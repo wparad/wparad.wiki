@@ -2,6 +2,7 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 
 ## AWS
 * [Connecting to RDS using SSM](https://www.element7.io/2021/01/aws-ssm-session-manager-port-forwarding-to-rds-without-ssh/)
+* Debugging a container in Fargate - `aws ssm start-session --target="ecs:${ClusterName}_${TaskId}_${ContainerRuntimeId}"`
 
 ## Reading articles
 * You won't be punished for a [Good Culture](https://www.fmlainsights.com/how-does-an-employer-respond-to-an-employee-with-a-terminal-illness-and-who-doesnt-have-long-to-live/)
