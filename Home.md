@@ -1,8 +1,9 @@
 Welcome to my wiki, where I keep track of things that I found relevant at some point in my past. Are they relevant today, who knows /shrung
 
+## AWS
 * [Connecting to RDS using SSM](https://www.element7.io/2021/01/aws-ssm-session-manager-port-forwarding-to-rds-without-ssh/)
 
-
+## Reading articles
 * You won't be punished for a [Good Culture](https://www.fmlainsights.com/how-does-an-employer-respond-to-an-employee-with-a-terminal-illness-and-who-doesnt-have-long-to-live/)
 * Bad engineers are promoted, but it isn't their fault [Details here](https://medium.com/@bdcroteau/delusions-in-tech-87f6571ced89)
 * How tech debt costs a company millions [automated trading fail](https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/)
@@ -15,3 +16,6 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 * [Questions to ask in interviews](https://www.keyvalues.com/culture-queries)
 * [Don't say hey in Slack async chat](https://www.nohello.com/) - No Hello.com
 * [Employee's deciding their own salaries](https://hbr.org/2011/12/first-lets-fire-all-the-managers) [Morningstar](https://www.morningstarco.com/) tomatoes and Buurtzorg
+
+## Security advice:
+* [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
