@@ -1,3 +1,17 @@
 Welcome to my wiki, where I keep track of things that I found relevant at some point in my past. Are they relevant today, who knows /shrung
 
 * [Connecting to RDS using SSM](https://www.element7.io/2021/01/aws-ssm-session-manager-port-forwarding-to-rds-without-ssh/)
+
+
+* You won't be punished for a [Good Culture](https://www.fmlainsights.com/how-does-an-employer-respond-to-an-employee-with-a-terminal-illness-and-who-doesnt-have-long-to-live/)
+* Bad engineers are promoted, but it isn't their fault [Details here](https://medium.com/@bdcroteau/delusions-in-tech-87f6571ced89)
+* How tech debt costs a company millions [automated trading fail](https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/)
+* Why [estimation is always wrong](https://erikbern.com/2019/04/15/why-software-projects-take-longer-than-you-think-a-statistical-model.html)
+* [Reusable growth model](https://docs.google.com/spreadsheets/d/1qkkpgvhB6sq0FTfZXtNhhXSBBp5xbZIGQFttGHg7YFI/edit#gid=0)
+* [If you do not need to communicate, don't](https://phys.org/news/2019-01-ants-megaprojects.html)
+* [Developers don't know security](https://www.zdnet.com/article/study-shows-programmers-will-take-the-easy-way-out-and-not-implement-proper-password-security/) - [If you want I will store the password encrypted](https://net.cs.uni-bonn.de/fileadmin/user_upload/naiakshi/Naiakshina_Password_Study.pdf)
+  * [Why Do Developers Get Password Storage Wrong?](https://dl.acm.org/doi/pdf/10.1145/3133956.3134082)
+* Dedicating time to engineering effectiveness is critical for success of a larger organization: http://www.gigamonkeys.com/flowers/
+* [Questions to ask in interviews](https://www.keyvalues.com/culture-queries)
+* [Don't say hey in Slack async chat](https://www.nohello.com/) - No Hello.com
+* [Employee's deciding their own salaries](https://hbr.org/2011/12/first-lets-fire-all-the-managers) [Morningstar](https://www.morningstarco.com/) tomatoes and Buurtzorg
