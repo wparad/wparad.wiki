@@ -17,6 +17,7 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 * [Questions to ask in interviews](https://www.keyvalues.com/culture-queries)
 * [Don't say hey in Slack async chat](https://www.nohello.com/) - No Hello.com
 * [Employee's deciding their own salaries](https://hbr.org/2011/12/first-lets-fire-all-the-managers) [Morningstar](https://www.morningstarco.com/) tomatoes and Buurtzorg
+* [Breaking up EM, PM, and architect responsibilities](https://larahogan.me/blog/team-leader-venn-diagram/)
 
 ## Security advice:
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
