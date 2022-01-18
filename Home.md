@@ -20,3 +20,6 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 
 ## Security advice:
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
+
+## Some relevant jokes on modern humans
+* [Definition of heretic](https://www.theguardian.com/stage/2005/sep/29/comedy.religion)
