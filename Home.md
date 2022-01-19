@@ -22,7 +22,10 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 ## Technical related things
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
 
-## Security advice:
+### AWS
+* [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
+
+## Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
 
 ## Some relevant jokes on modern humans
