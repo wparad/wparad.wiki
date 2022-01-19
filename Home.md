@@ -3,6 +3,8 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 ## AWS
 * [Connecting to RDS using SSM](https://www.element7.io/2021/01/aws-ssm-session-manager-port-forwarding-to-rds-without-ssh/)
 * Debugging a container in Fargate - `aws ssm start-session --target="ecs:${ClusterName}_${TaskId}_${ContainerRuntimeId}"`
+* [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
+* Log in to ECR repo: `aws ecr get-login-password | docker login --username AWS --password-stdin $ACCOUNT_ID_HERE.dkr.ecr.us-west-2.amazonaws.com`
 
 ## Reading articles
 * You won't be punished for a [Good Culture](https://www.fmlainsights.com/how-does-an-employer-respond-to-an-employee-with-a-terminal-illness-and-who-doesnt-have-long-to-live/)
@@ -21,10 +23,6 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 
 ## Technical related things
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
-
-### AWS
-* [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
-* Log in to ECR repo: `aws ecr get-login-password | docker login --username AWS --password-stdin $ACCOUNT_ID_HERE.dkr.ecr.us-west-2.amazonaws.com`
 
 ## Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
