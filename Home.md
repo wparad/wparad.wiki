@@ -24,6 +24,7 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 
 ### AWS
 * [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
+* Log in to ECR repo: `aws ecr get-login-password | docker login --username AWS --password-stdin $ACCOUNT_ID_HERE.dkr.ecr.us-west-2.amazonaws.com`
 
 ## Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
