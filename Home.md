@@ -21,6 +21,9 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 * [Employee's deciding their own salaries](https://hbr.org/2011/12/first-lets-fire-all-the-managers) [Morningstar](https://www.morningstarco.com/) tomatoes and Buurtzorg
 * [Breaking up EM, PM, and architect responsibilities](https://larahogan.me/blog/team-leader-venn-diagram/)
 
+## Leadership and People Management
+* [Conditions for improvemnt](https://medium.com/@royrapoport/the-five-conditions-for-improvement-20909f856dab)
+
 ## Technical related things
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
 
