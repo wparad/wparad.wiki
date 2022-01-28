@@ -23,6 +23,7 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 
 ## Leadership and People Management
 * [Conditions for improvemnt](https://medium.com/@royrapoport/the-five-conditions-for-improvement-20909f856dab)
+* [1-1 Questions](https://jasonevanish.com/2014/05/29/101-questions-to-ask-in-1-on-1s/)
 
 ## Technical related things
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
