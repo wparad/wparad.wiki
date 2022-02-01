@@ -27,6 +27,7 @@ Welcome to my wiki, where I keep track of things that I found relevant at some p
 
 ## Technical related things
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
+* [Extreme programming practices and recommendations on conventions](https://wiki.c2.com/?CodingConvention)
 
 ## Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
