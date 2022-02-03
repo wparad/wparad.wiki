@@ -1,11 +1,11 @@
 Welcome to my wiki, where I keep track of things that I found relevant at some point in my past. Some people call this my knowledge archive, or **Manager Readme**. Are these things relevant today, who knows /shrung
 
-# Things about me:
+## Things about me:
 
-## How I Lead
+### How I Lead
 Here are some metrics I claim to care about. I track these as best as I can: engineer happiness, ambition to innovate, spare capacity, number of issues sourced from package updates/vulnerabilities/features delivered, positive customer experience feedback.
 
-## Leadership principles
+### Leadership principles
 Everyone cares about something, first and foremost I care about:
 * Transparency
 * Adaptability
