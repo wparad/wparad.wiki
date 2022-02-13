@@ -29,6 +29,7 @@ Everyone cares about something, first and foremost I care about:
 * [If you do not need to communicate, don't](https://phys.org/news/2019-01-ants-megaprojects.html)
 * [Developers don't know security](https://www.zdnet.com/article/study-shows-programmers-will-take-the-easy-way-out-and-not-implement-proper-password-security/) - [If you want I will store the password encrypted](https://net.cs.uni-bonn.de/fileadmin/user_upload/naiakshi/Naiakshina_Password_Study.pdf)
   * [Why Do Developers Get Password Storage Wrong?](https://dl.acm.org/doi/pdf/10.1145/3133956.3134082)
+  * [Maybe this links works](https://dl.acm.org/doi/fullHtml/10.1145/3290605.3300370#:~:text=ACKNOWLEDGMENTS%20REFERENCES%20FOOTNOTE-,%E2%80%9CIf%20you%20want%2C%20I%20can%20store%20the%20encrypted%20password.,Field%20Study%20with%20Freelance%20Developers&text=In%202017%20and%202018%2C%20Naiakshina%20et%20al.&text=The%20authors'%20results%20showed%20that,students%20implemented%20secure%20password%20storage.)
 * Dedicating time to engineering effectiveness is critical for success of a larger organization: http://www.gigamonkeys.com/flowers/
 * [Questions to ask in interviews](https://www.keyvalues.com/culture-queries)
 * [Don't say hey in Slack async chat](https://www.nohello.com/) - No Hello.com
