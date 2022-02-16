@@ -12,6 +12,11 @@ Everyone cares about something, first and foremost I care about:
 * Sustainability
 * Accountability
 
+### How I measure a team's success
+These are the important metrics: engineer happiness, ambition to innovate, spare capacity, number of issues sourced from package updates/vulnerabilities/features delivered, positive customer experience feedback
+
+While they are not easy to measure, you get what you measure. So measure what you want.
+
 ## Great knowledge sources
 
 ### AWS
