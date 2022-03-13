@@ -1,7 +1,7 @@
 Hey, I'm Warren, and I enjoy helping people. Let me get to the point:
 
 I want to help you. To do that most effectively, explicitly share the problem you are having.
-1. **Don't ask to ask** - if instead of asking your question, you asked if someone has done something or for an expert, now is a great time to improve your question with your actual problem.
+1. [**Don't ask to ask**](https://dontasktoask.com/) - if instead of asking your question, you asked if someone has done something or for an expert, now is a great time to improve your question with your actual problem.
 2. **Come with an error message** - I can't help unless I know your exact problem. Also don't just say "It's a CORS error", there are tons of CORS errors and lots of different solutions, I need to see the exact problem.
 3. **Do your research** - Did you google for that exact problem, find possible answers on SO, and try them out? If not now is a good time to go back and do that. Struggle just a little bit, it will help you learn, and be able to better describe the problem you are having.
 4. **Don't challenge the solution** you are given. If you ask for a solution, and you get back one, don't immediately say "That doesn't work for me." That's being an asshole. If there some reason the solution doesn't work for you, explain calmly what additional constraints you have that prevent it from working.
