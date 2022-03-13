@@ -1,0 +1,28 @@
+Hey, I'm Warren, and I enjoy helping people. Let me get to the point:
+
+I want to help you. To do that most effectively, explicitly share the problem you are having.
+1. **Don't ask to ask** - if instead of asking your question, you asked if someone has done something or for an expert, now is a great time to improve your question with your actual problem.
+2. **Come with an error message** - I can't help unless I know your exact problem. Also don't just say "It's a CORS error", there are tons of CORS errors and lots of different solutions, I need to see the exact problem.
+3. **Do your research** - Did you google for that exact problem, find possible answers on SO, and try them out? If not now is a good time to go back and do that. Struggle just a little bit, it will help you learn, and be able to better describe the problem you are having.
+4. **Don't challenge the solution** you are given. If you ask for a solution, and you get back one, don't immediately say "That doesn't work for me." That's being an asshole. If there some reason the solution doesn't work for you, explain calmly what additional constraints you have that prevent it from working.
+5. **Don't argue with opinions** - I probably have different preferences than you. You asked for my help, and I'm trying to provide it, it comes with my preferences. If you don't like them, great, you don't have to use them. But don't turn around tell me why your solution is better, I honestly don't have time to care.
+
+
+## The long version
+To be able to help as many people as I can, getting to the point as fast as possible is important, but it also can be jarring. So rather than explain a huge back story up front, I've shared above exactly what you can do to help me (and others in the community) help you.
+
+Don't ask "Has anyone done X before" or "Is there anyone here who is an expert with Y?". You don't actually care about the answer to that question, because it doesn't help you solve the problem. What you care about is how to solve the exact problem you are having. Since we help so many people, don't waste time by not getting to the point. Specifically ask the exact question. And it's possible, even if we aren't an expert in that area or have done that before, that we might be able to answer.
+
+We also don't automatically know the answer to every question, but we know a lot. The problem is that every problem is nuanced, so there is no one right solution. Figuring out which problem we are trying to solve is a huge part of the issue. You might have seen this before:
+
+> There was an engineer who had an exceptional gift for fixing all things mechanical. After serving his company loyally for over 30 years, he happily retired. Several years later his company contacted him regarding a seemingly impossible problem they were having with one of their multi-million dollar machines. They had tried everything and everyone else to get the machine fixed, but to no avail. In desperation, they called on the retired engineer who had solved so many of their problems in the past.
+>
+> The engineer reluctantly took the challenge. He spent a day studying the huge machine. At the end of the day he marked a small “x” in chalk on a particular component of the machine and proudly stated, “This is where your problem is.” The part was replaced and the machine worked perfectly again.
+>
+> The company received a bill for $50,000 from the engineer for his service. They demanded an itemized accounting of his charges. The engineer responded briefly:
+>
+> One chalk mark………………….$1
+>
+> Knowing where to put it……..$49,999
+
+And that's the point, diving into solving the problem is most of the work. It also means coming to the table as a partnership. We work together to help solve the problem. But that means you need to be part of this, it isn't you give me problem, I give you answer. The real path we will take is a journey of problem solving that you will accomplish with me as your guide. If you don't know the language you are using, start learning it, if you aren't able to articulate the concrete problem yet, focus on that.
