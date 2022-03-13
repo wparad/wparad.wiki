@@ -1,4 +1,6 @@
-Hey, I'm Warren, and I enjoy helping people. Let me get to the point:
+Hey there junior engineer,
+
+I'm Warren, and I enjoy helping people. Let me get to the point:
 
 I want to help you. To do that most effectively, explicitly share the problem you are having.
 1. [**Don't ask to ask**](https://dontasktoask.com/) - if instead of asking your question, you asked if someone has done something or for an expert, now is a great time to improve your question with your actual problem.
@@ -7,6 +9,9 @@ I want to help you. To do that most effectively, explicitly share the problem yo
 4. **Don't challenge the solution** you are given. If you ask for a solution, and you get back one, don't immediately say "That doesn't work for me." That's being an asshole. If there some reason the solution doesn't work for you, explain calmly what additional constraints you have that prevent it from working.
 5. **Don't argue with opinions** - I probably have different preferences than you. You asked for my help, and I'm trying to provide it, it comes with my preferences. If you don't like them, great, you don't have to use them. But don't turn around tell me why your solution is better, I honestly don't have time to care.
 
+### Some additional wisdom
+* You also want to avoid asking questions about topics that no one will know about. For example, when will feature X be available, or what's the cheapest way to solve problem Y. No one has all the answers, and these sorts of things can be found by searching through the plethora of docs out there. Also we don't have the context to the specific problem, so you'll need to share that first.
+* Ask better questions. Your question could be good, but can it be better? Always, think about your perfect outcome and put everything into asking the best question you can. That also means thinking through "is this a good question". There isn't such a thing as a stupid question, but there are really bad questions. If you don't understand something ASK. But whatever you do, don't ask a question that can be easily answered by doing your research. If I can answer it by Googling for something, so can you. And if you can't, ask how to google for something. Googling is a skill.
 
 ## The long version
 To be able to help as many people as I can, getting to the point as fast as possible is important, but it also can be jarring. So rather than explain a huge back story up front, I've shared above exactly what you can do to help me (and others in the community) help you.
