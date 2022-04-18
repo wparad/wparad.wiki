@@ -32,11 +32,9 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * Why [estimation is always wrong](https://erikbern.com/2019/04/15/why-software-projects-take-longer-than-you-think-a-statistical-model.html)
 * [Reusable growth model](https://docs.google.com/spreadsheets/d/1qkkpgvhB6sq0FTfZXtNhhXSBBp5xbZIGQFttGHg7YFI/edit#gid=0)
 * [If you do not need to communicate, don't](https://phys.org/news/2019-01-ants-megaprojects.html)
-* [Developers don't know security](https://www.zdnet.com/article/study-shows-programmers-will-take-the-easy-way-out-and-not-implement-proper-password-security/) - [If you want I will store the password encrypted](https://net.cs.uni-bonn.de/fileadmin/user_upload/naiakshi/Naiakshina_Password_Study.pdf)
-  * [Why Do Developers Get Password Storage Wrong?](https://dl.acm.org/doi/pdf/10.1145/3133956.3134082)
-  * [Maybe this links works](https://dl.acm.org/doi/fullHtml/10.1145/3290605.3300370#:~:text=ACKNOWLEDGMENTS%20REFERENCES%20FOOTNOTE-,%E2%80%9CIf%20you%20want%2C%20I%20can%20store%20the%20encrypted%20password.,Field%20Study%20with%20Freelance%20Developers&text=In%202017%20and%202018%2C%20Naiakshina%20et%20al.&text=The%20authors'%20results%20showed%20that,students%20implemented%20secure%20password%20storage.)
-  * [Archive of study](https://github.com/wparad/wparad/files/8056850/If.you.want.I.can.store.the.encrypted.password.A.Password-Storage.Field.Study.with.Freelance.Developers.pdf)
-  * [Naiakshina_Password_Study.pdf](https://github.com/wparad/wparad/files/8069392/Naiakshina_Password_Study.pdf)
+* Developers don't know security - [If you want I will store the password encrypted](https://dl.acm.org/doi/fullHtml/10.1145/3290605.3300370)
+  * [Why Do Developers Get Password Storage Wrong?](https://dl.acm.org/doi/fullHtml/10.1145/3290605.3300370)
+  * [Archive.pdf](https://github.com/wparad/wparad/files/8056850/If.you.want.I.can.store.the.encrypted.password.A.Password-Storage.Field.Study.with.Freelance.Developers.pdf) [Archive2.pdf](https://github.com/wparad/wparad/files/8069392/Naiakshina_Password_Study.pdf)
 
 * Dedicating time to engineering effectiveness is critical for success of a larger organization: http://www.gigamonkeys.com/flowers/
 * [Questions to ask in interviews](https://www.keyvalues.com/culture-queries)
