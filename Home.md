@@ -49,7 +49,8 @@ While they are not easy to measure, you get what you measure. So measure what yo
 ### Technical related things
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
 * [Extreme programming practices and recommendations on conventions](https://wiki.c2.com/?CodingConvention)
-* [It's important to spend X% of your time improving effectiveness](https://gigamonkeys.com/flowers/
+* [It's important to spend X% of your time improving effectiveness](https://gigamonkeys.com/flowers/)
+* [Curated list of falsehoods that programmers believe](https://github.com/kdeldycke/awesome-falsehood)
 
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
