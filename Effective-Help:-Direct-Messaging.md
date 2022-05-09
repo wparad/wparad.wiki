@@ -1,5 +1,3 @@
-## Advice about direct messages
-
 Hey there,
 
 You've asked about a direct message or setting up a call. This happens pretty frequently, so I've written this helpful guide to hopefully give you the most effective help possible.
