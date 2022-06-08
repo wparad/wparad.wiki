@@ -51,6 +51,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Extreme programming practices and recommendations on conventions](https://wiki.c2.com/?CodingConvention)
 * [It's important to spend X% of your time improving effectiveness](https://gigamonkeys.com/flowers/)
 * [Curated list of falsehoods that programmers believe](https://github.com/kdeldycke/awesome-falsehood)
+* [HTTP/3 + QUIC](https://www.smashingmagazine.com/2021/08/http3-core-concepts-part1/)
 
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
