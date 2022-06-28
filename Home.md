@@ -8,9 +8,9 @@ Here are some metrics I claim to care about. I track these as best as I can: eng
 ### Leadership principles
 Everyone cares about something, first and foremost I care about:
 * Transparency
+* Accountability
 * Adaptability
 * Sustainability
-* Accountability
 
 ### How I measure a team's success
 These are the important metrics: engineer happiness, ambition to innovate, spare capacity, number of issues sourced from package updates/vulnerabilities/features delivered, positive customer experience feedback
