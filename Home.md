@@ -13,7 +13,7 @@ Everyone cares about something, first and foremost I care about:
 * Sustainability
 
 ### How I measure a team's success
-These are the important metrics: engineer happiness, ambition to innovate, spare capacity, number of issues sourced from package updates/vulnerabilities/features delivered, positive customer experience feedback
+These are the important metrics: engineer happiness, ambition to innovate, spare capacity, number of issues sourced from package updates/vulnerabilities/features delivered, positive customer experience feedback. The deep dive on these is [expanded in this article](https://medium.com/teaminator/measuring-team-success-f205aee99dd7).
 
 While they are not easy to measure, you get what you measure. So measure what you want.
 
@@ -45,6 +45,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Scrum isn't effective](https://blog.pragmaticengineer.com/project-management-at-big-tech/)
 * Why [estimation is always wrong](https://erikbern.com/2019/04/15/why-software-projects-take-longer-than-you-think-a-statistical-model.html)
 * [Breaking up EM, PM, and architect responsibilities](https://larahogan.me/blog/team-leader-venn-diagram/)
+* [How to interview](./The-Interview-Process)
 
 ### Leadership and People Management
 * [Conditions for improvemnt](https://medium.com/@royrapoport/the-five-conditions-for-improvement-20909f856dab)
