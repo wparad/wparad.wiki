@@ -51,6 +51,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Conditions for improvemnt](https://medium.com/@royrapoport/the-five-conditions-for-improvement-20909f856dab)
 * [1-1 Questions](https://jasonevanish.com/2014/05/29/101-questions-to-ask-in-1-on-1s/)
 * [How to the coding interview](https://freakingrectangle.com/2022/04/15/how-to-freaking-hire-great-developers/)
+* [Even the DoD has better agile practices than your team](https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF?mc_cid=af51b76569&mc_eid=489558bcc1)
 
 ### Technical related things
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
