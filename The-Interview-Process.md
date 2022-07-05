@@ -61,3 +61,6 @@ Before you start this interview make sure to get feedback from the other 4 inter
     - Whatever questions a candidate has, have them ask, hearing them talk is a critical part of the interview. What they ask about (assuming they aren’t canned questions) tell you a lot about who they are.
 - What didn’t we ask you that we should have [Experienced candidates only]
     - Great leaders know where their weaknesses are. Give them the opportunity for the floor to talk about this.
+
+## Questions engineers should ask while interviewing
+https://posthog.com/blog/what-to-ask-in-interviews
