@@ -53,8 +53,8 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [How to the coding interview](https://freakingrectangle.com/2022/04/15/how-to-freaking-hire-great-developers/)
 * Even the DoD has better agile practices than your team - [DIB Guide -Detecting Agile BS](https://github.com/wparad/wparad/files/9003511/DIB_DETECTING_AGILE_BS_2018.10.05.pdf)
 
-
 ### Technical related things
+* [AWS: Fairness in multi-tenant systems](https://aws.amazon.com/builders-library/fairness-in-multi-tenant-systems/)
 * [All progress bars are wrong](https://www.youtube.com/watch?v=CvkOWb1U-LI)
 * [Extreme programming practices and recommendations on conventions](https://wiki.c2.com/?CodingConvention)
 * [It's important to spend X% of your time improving effectiveness](https://gigamonkeys.com/flowers/)
