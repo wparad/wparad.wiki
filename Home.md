@@ -40,6 +40,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Questions to ask in interviews](https://www.keyvalues.com/culture-queries)
 * [Don't say hey in Slack async chat](https://www.nohello.com/) - No Hello.com
 * [Employee's deciding their own salaries](https://hbr.org/2011/12/first-lets-fire-all-the-managers) [Morningstar](https://www.morningstarco.com/) tomatoes and Buurtzorg
+* [Why receiving positive feedback is challenging](https://theoatmeal.com/comics/brain_compliments) - (Hint: It's not your fault)
 
 ### Team Management
 * [Scrum isn't effective](https://blog.pragmaticengineer.com/project-management-at-big-tech/)
