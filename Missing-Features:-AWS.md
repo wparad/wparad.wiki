@@ -23,3 +23,7 @@ Some great features AWS should have but it doesn't:
 
 ### Marketplace
 * Does not support bank accounts outside of the US (Section 5.2 of the contract)
+
+### APIGW Rest APIs
+Never use them, Http APIs are soo much better. "But I want REST", yes, we all do. So implement REST in your application, but still use the "HTTP API" version.
+The Rest APIs are just bad, but here's what makes them even worse: https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html#api-gateway-known-issues-rest-apis
