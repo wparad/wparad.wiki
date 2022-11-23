@@ -17,3 +17,9 @@ Some great features AWS should have but it doesn't:
 
 ### Chaos engineering
 * No ability to force a failover in Route53, trigger error responses from DynamoDB or Lambda
+
+### Billing
+* Invoicing does not support CHF
+
+### Marketplace
+* Does not support bank accounts outside of the US
