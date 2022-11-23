@@ -22,4 +22,4 @@ Some great features AWS should have but it doesn't:
 * Invoicing does not support CHF
 
 ### Marketplace
-* Does not support bank accounts outside of the US
+* Does not support bank accounts outside of the US (Section 5.2 of the contract)
