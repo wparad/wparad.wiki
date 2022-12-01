@@ -1,0 +1,40 @@
+These are common patterns that are much better to implement than their alternatives. You'll find following these avoids common pitfalls and other complexities that make coding a challenge.
+
+## All dependencies are injected in constructors of classes
+No `new`ing up of dependencies inside functions or anywhere else.
+
+## No singletons except in languages that support mocking imports
+Most languages don't support `Mock`ing imports. The rare exception are languages like `javascript` that don't have "class" or "library" imports but instead actually import code. With Javascript you can mock imports, and imports can be treated as dependencies. The one exclusion to this rule is when using a singleton pattern.
+
+## No code execution in constructors
+Constructors should never contain executable code other than parameter munging. The reason is that it is impossible to **not** execute this code during a unit test. If you can't exclude the execution of code in a unit test, then you can't actually test just a single method.
+
+## All classes go in their own file
+And all files must be named the same as their class. To easily find the appropriate class or file, IDEs and search tools are optimized for this. Using different names between these two causes great confusion for additional engineers trying to find these classes later.
+
+Multiple classes in the same file are hard to figure out what is going wrong.
+
+The one exception to this is DTOs - Data Transfer Objects, in other words definitions of DB Schemas or API endpoint objects can go in shared places assuming they are small in size.
+
+## New everything in the `Composition root`
+Do not use a DI Framework. It might be tempting to use a magic DI Framework if you have more than 100 classes that all get newed up. At 100, it is still 100x better to new everything in the root. The composition root is the top level class of your program (it doesn't have to be `index.js` or `__init__.py`, but it is somewhere). This is the only place where new objects should be created as dependencies.
+
+The three exclusions to this rule are:
+* Task/Thread creation for parallel processing (`await Task.create`...)
+* DB Connection pooling providers (`with connection.create`...)
+* Factory classes that are used when thousands of instances of the same class are going to be generated (`CarFactory.createCar(params)`)
+
+## Do not trust http responses from services
+HTTP Responses from services should not be taken at face value. Sure 404 means Not Found, and 401 means not authorized. However, those are the errors, do not immediately assume that there is a problem on your side. For instance, let's say you are using a token from an auth provider to call another service. If that service returns a 401, do not assume it is a problem with the token. It is much more likely for that service to have a bug than the auth provider. If you are getting back 401s correctly, change your code, but a wrong pattern for this would be:
+```js
+try {
+  await callService();
+} catch (error) {
+  if (error.status === 401) {
+    await getNewToken();
+    await callService();
+  }
+}
+```
+
+If there is a bug with the service, then `getNewToken` will be called an unnecessary extra number of times.
