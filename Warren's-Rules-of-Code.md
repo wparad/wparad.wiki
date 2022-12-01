@@ -38,3 +38,12 @@ try {
 ```
 
 If there is a bug with the service, then `getNewToken` will be called an unnecessary extra number of times.
+
+## Test deduplication is bad
+Unlike most code where we have to decide should we refactor to have a single function do to X, tests should never be refactored in this way. Tests should be as simple as possible and duplicate as much code too. The more complex a test is the harder it is change, and the more complicated it has to be, tells us that our source code isn't optimized to support testing. Fix the code. It makes way more sense for every test to have its own `Setup` `execute` `teardown` inside the test method than it does for multiple tests to share the same setup. Sharing code between tests is a great way to have unexpected failures during testing.
+
+## Do not unit test libraries
+Libraries are already tested, do not test again. If you are writing service level tests, then these will call the libraries already, explicit unit testing should mock all libraries.
+
+## Do not `assert` invalid situations and test for them
+Only unit test happy path code. Unhappy path code should implicitly throw an error, we don't need nor should ever test that. If there is a specific place where the business logic is expecting an explicit error or attempts to handle an explicit thrown error, then that's worth testing. Testing that code throws when the wrong thing happen isn't valuable and worse it creates more effort on later changes that attempt to fix those errors or create graceful degradation.
