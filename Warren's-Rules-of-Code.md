@@ -1,22 +1,23 @@
 These are common patterns that are much better to implement than their alternatives. You'll find following these avoids common pitfalls and other complexities that make coding a challenge.
 
-## All dependencies are injected in constructors of classes
+## General Development
+### All dependencies are injected in constructors of classes
 No `new`ing up of dependencies inside functions or anywhere else.
 
-## No singletons except in languages that support mocking imports
+### No singletons except in languages that support mocking imports
 Most languages don't support `Mock`ing imports. The rare exception are languages like `javascript` that don't have "class" or "library" imports but instead actually import code. With Javascript you can mock imports, and imports can be treated as dependencies. The one exclusion to this rule is when using a singleton pattern.
 
-## No code execution in constructors
+### No code execution in constructors
 Constructors should never contain executable code other than parameter munging. The reason is that it is impossible to **not** execute this code during a unit test. If you can't exclude the execution of code in a unit test, then you can't actually test just a single method.
 
-## All classes go in their own file
+### All classes go in their own file
 And all files must be named the same as their class. To easily find the appropriate class or file, IDEs and search tools are optimized for this. Using different names between these two causes great confusion for additional engineers trying to find these classes later.
 
 Multiple classes in the same file are hard to figure out what is going wrong.
 
 The one exception to this is DTOs - Data Transfer Objects, in other words definitions of DB Schemas or API endpoint objects can go in shared places assuming they are small in size.
 
-## New everything in the `Composition root`
+### New everything in the `Composition root`
 Do not use a DI Framework. It might be tempting to use a magic DI Framework if you have more than 100 classes that all get newed up. At 100, it is still 100x better to new everything in the root. The composition root is the top level class of your program (it doesn't have to be `index.js` or `__init__.py`, but it is somewhere). This is the only place where new objects should be created as dependencies.
 
 The three exclusions to this rule are:
@@ -24,7 +25,7 @@ The three exclusions to this rule are:
 * DB Connection pooling providers (`with connection.create`...)
 * Factory classes that are used when thousands of instances of the same class are going to be generated (`CarFactory.createCar(params)`)
 
-## Do not trust http responses from services
+### Do not trust http responses from services
 HTTP Responses from services should not be taken at face value. Sure 404 means Not Found, and 401 means not authorized. However, those are the errors, do not immediately assume that there is a problem on your side. For instance, let's say you are using a token from an auth provider to call another service. If that service returns a 401, do not assume it is a problem with the token. It is much more likely for that service to have a bug than the auth provider. If you are getting back 401s correctly, change your code, but a wrong pattern for this would be:
 ```js
 try {
@@ -39,11 +40,13 @@ try {
 
 If there is a bug with the service, then `getNewToken` will be called an unnecessary extra number of times.
 
-## Test deduplication is bad
+## Testing
+
+### Test deduplication is bad
 Unlike most code where we have to decide should we refactor to have a single function do to X, tests should never be refactored in this way. Tests should be as simple as possible and duplicate as much code too. The more complex a test is the harder it is change, and the more complicated it has to be, tells us that our source code isn't optimized to support testing. Fix the code. It makes way more sense for every test to have its own `Setup` `execute` `teardown` inside the test method than it does for multiple tests to share the same setup. Sharing code between tests is a great way to have unexpected failures during testing.
 
-## Do not unit test libraries
+### Do not unit test libraries
 Libraries are already tested, do not test again. If you are writing service level tests, then these will call the libraries already, explicit unit testing should mock all libraries.
 
-## Do not `assert` invalid situations and test for them
+### Do not `assert` invalid situations and test for them
 Only unit test happy path code. Unhappy path code should implicitly throw an error, we don't need nor should ever test that. If there is a specific place where the business logic is expecting an explicit error or attempts to handle an explicit thrown error, then that's worth testing. Testing that code throws when the wrong thing happen isn't valuable and worse it creates more effort on later changes that attempt to fix those errors or create graceful degradation.
