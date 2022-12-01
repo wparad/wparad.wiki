@@ -40,6 +40,9 @@ try {
 
 If there is a bug with the service, then `getNewToken` will be called an unnecessary extra number of times.
 
+### Duplication is not always bad
+Knowing the difference between good deduplication and bad is critical. Just because two methods do the exact same thing, doesn't mean that they **must** do the exact same thing. They just happen to do it right now. If they **must** then immediately group that logic together. However if these two things can change independently then there is negative value to grouping them together. You are pushing all the complexity from the source locations into a shared location. Once you get to 3~6 instances of exactly the same code, that's the moment to consider pulling out only the share core code. Doing it before that moment and forcing different patterns to support deduplication creates bad code architecture.
+
 ## Testing
 
 ### Test deduplication is bad
