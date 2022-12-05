@@ -52,7 +52,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [How to interview](./The-Interview-Process)
 
 ### Leadership and People Management
-* [Conditions for improvemnt](https://medium.com/@royrapoport/the-five-conditions-for-improvement-20909f856dab)
+* [Conditions for improvement](https://medium.com/@royrapoport/the-five-conditions-for-improvement-20909f856dab)
 * [1-1 Questions](https://jasonevanish.com/2014/05/29/101-questions-to-ask-in-1-on-1s/)
 * [How to the coding interview](https://freakingrectangle.com/2022/04/15/how-to-freaking-hire-great-developers/)
 * Even the DoD has better agile practices than your team - [DIB Guide -Detecting Agile BS](https://github.com/wparad/wparad/files/9003511/DIB_DETECTING_AGILE_BS_2018.10.05.pdf)
