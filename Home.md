@@ -42,6 +42,9 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Employee's deciding their own salaries](https://hbr.org/2011/12/first-lets-fire-all-the-managers) [Morningstar](https://www.morningstarco.com/) tomatoes and Buurtzorg
 * [Why receiving positive feedback is challenging](https://theoatmeal.com/comics/brain_compliments) - (Hint: It's not your fault)
 
+### Engineer Organization technical evaluation
+* [Advice on how to do a technical eval](https://blog.langworth.com/tech-eval)
+
 ### Team Management
 * [Scrum isn't effective](https://blog.pragmaticengineer.com/project-management-at-big-tech/)
 * Why [estimation is always wrong](https://erikbern.com/2019/04/15/why-software-projects-take-longer-than-you-think-a-statistical-model.html)
