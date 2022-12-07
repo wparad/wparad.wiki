@@ -52,6 +52,9 @@ This pattern is so bad it has its own name. Never throw an exception when you ca
 
 That's the full list. Any other exception in your code is absolutely not appropriate.
 
+### Comments
+Comments should never describe what code does, they should describe why the code does it the way it does it. A comment like `fetch data from database` is worse than worthless, the only thing worse is a comment like "fetch data from database and retries 5 times on failure". That couples the implementation "5 retries" to the comment, and then if the retries change the comment must also. Don't "rewrite code in english" in a comment, that's completely unnecessary. A much better comment is the why "We retry from the database up to 5 times because the database is actually unreliable and waiting ~5 seconds is okay because this is executed async". Or "We retry multiple times because we assume eventual consistency and have a conditional update. When it fails we'll retry and attempt to merge the states. If it can't be merged, then we throw". Those are much better comments.
+
 # Testing
 
 ### Test deduplication is bad
@@ -74,3 +77,17 @@ Any test that is an integration tests should be run **after** deployment to prod
 There is only one long lived environment, and that's `production`. There is no `test`, there is no `staging`, there is only `production`. A shared environment is always wrong, environments serve one version of code at a time. Temporary environments to load test or run more extensive tests can and should be set up. All non-production tests are run against an ephemeral development environment which is dynamically created when a PR is made and destroyed as soon as the PR is merged.
 
 The one caveat to this is each engineer get's there own account to run their code in for development purposes.
+
+# Pull/Merge Requests
+
+### Everything is a discussion
+Never use "comment" or posts to PRs that don't allow a discussion. It's impossible to follow and makes updating and tracking their completion a challenging activity. "what's the status of a comment", is a question no one wants to answer. Always use discussions, for everything.
+
+### Don't mark discussions as resolved until they actually are
+If there is a problem in a PR and you fix it in a commit, don't mark the discussion as resolved until after the commits have been pushed to the PR. If you do it the other way around, you confuse your reviewers by telling them it is fixed. Then they'll go to the PR and see it as not fixed.
+
+### Resolve discussions with a comment
+Context goes a long way, unless you yourself started the discussion, when you resolve a discussion, add a comment "updated", or "closed because we agreed X". Don't just close, and definitely don't close with "resolved due to offline discussion", no one knows what that discussion was, put it in the tool so everyone can see.
+
+### Never squash or rebase unless absolutely necessary
+Squashing and rebasing during a PR makes it impossible for reviewers to see what has changed. And after a merge they corrupt the history pushed to the main line making tools that track down bugs impossible to use. While it may be "pretty" for you, it is actually negative value and pain for everyone else.
