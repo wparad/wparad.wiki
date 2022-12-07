@@ -53,3 +53,15 @@ Libraries are already tested, do not test again. If you are writing service leve
 
 ### Do not `assert` invalid situations and test for them
 Only unit test happy path code. Unhappy path code should implicitly throw an error, we don't need nor should ever test that. If there is a specific place where the business logic is expecting an explicit error or attempts to handle an explicit thrown error, then that's worth testing. Testing that code throws when the wrong thing happen isn't valuable and worse it creates more effort on later changes that attempt to fix those errors or create graceful degradation.
+
+### Do not run integration, e2e, or full "user flow" tests outside of production
+Can the test report a failure even if something outside of the source code being tested changed? If so this is an integration test. Integration tests can and will fail even if the code being changed has nothing to do with the test. That's because external services are not 100% reliable. These flaky tests by nature will prevent real production fixing code from making it to production. They are also frequently slow tests blocking and slowing down development.
+
+Any test that is an integration tests should be run **after** deployment to production. The integration between services must only be tested among the production versions of services and only outside of deployment.
+
+## Environment management
+
+### The one environment
+There is only one long lived environment, and that's `production`. There is no `test`, there is no `staging`, there is only `production`. A shared environment is always wrong, environments serve one version of code at a time. Temporary environments to load test or run more extensive tests can and should be set up. All non-production tests are run against an ephemeral development environment which is dynamically created when a PR is made and destroyed as soon as the PR is merged.
+
+The one caveat to this is each engineer get's there own account to run their code in for development purposes.
