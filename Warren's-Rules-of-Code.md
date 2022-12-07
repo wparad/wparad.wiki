@@ -1,6 +1,6 @@
 These are common patterns that are much better to implement than their alternatives. You'll find following these avoids common pitfalls and other complexities that make coding a challenge.
 
-## General Development
+# General Development
 ### All dependencies are injected in constructors of classes
 No `new`ing up of dependencies inside functions or anywhere else.
 
@@ -52,7 +52,7 @@ This pattern is so bad it has its own name. Never throw an exception when you ca
 
 That's the full list. Any other exception in your code is absolutely not appropriate.
 
-## Testing
+# Testing
 
 ### Test deduplication is bad
 Unlike most code where we have to decide should we refactor to have a single function do to X, tests should never be refactored in this way. Tests should be as simple as possible and duplicate as much code too. The more complex a test is the harder it is change, and the more complicated it has to be, tells us that our source code isn't optimized to support testing. Fix the code. It makes way more sense for every test to have its own `Setup` `execute` `teardown` inside the test method than it does for multiple tests to share the same setup. Sharing code between tests is a great way to have unexpected failures during testing.
@@ -68,7 +68,7 @@ Can the test report a failure even if something outside of the source code being
 
 Any test that is an integration tests should be run **after** deployment to production. The integration between services must only be tested among the production versions of services and only outside of deployment.
 
-## Environment management
+# Environment management
 
 ### The one environment
 There is only one long lived environment, and that's `production`. There is no `test`, there is no `staging`, there is only `production`. A shared environment is always wrong, environments serve one version of code at a time. Temporary environments to load test or run more extensive tests can and should be set up. All non-production tests are run against an ephemeral development environment which is dynamically created when a PR is made and destroyed as soon as the PR is merged.
