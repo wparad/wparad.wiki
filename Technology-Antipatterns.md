@@ -33,3 +33,10 @@ At that point there will be three files in the bucket:
 * route-222abc.js
 
 At some point later we can delete the `route-111aaa.js` because the index.html file that was referencing it no longer exists, BUT we will keep it for a some time (~1 month at least) to ensure future requests from a cached version of the index.html can still be resolved correctly.
+
+### Creating shared bot channels
+You are getting too much bot spam in your shared communication channels, be it Slack, Email, Discord, or whatever. One tendency is to create a shared channel to push those announcements to. You might even decide to create multiple channels one for each bot.
+
+Don't do this. On occasion you might find that you personally want certain notifications, if possible you can create a private channel just for your notifications, but shared channels are wrong. Why?
+
+Because if you are getting so many messages you need a dedicate place to put them then it becomes a dumping ground. This is especially horrific if these are "production incidents". When there is an incident you want that public and right in your view. You don't want that segregated to a separate location. If you are getting too many production incidents, the solution isn't to hide them from view, the solution is to fix them. Everything can be changed. If there are production incidents you can't do anything about, then you can stop creating an incident on that type of event. Don't report problems that aren't problems.
