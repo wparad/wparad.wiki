@@ -40,3 +40,20 @@ You are getting too much bot spam in your shared communication channels, be it S
 Don't do this. On occasion you might find that you personally want certain notifications, if possible you can create a private channel just for your notifications, but shared channels are wrong. Why?
 
 Because if you are getting so many messages you need a dedicate place to put them then it becomes a dumping ground. This is especially horrific if these are "production incidents". When there is an incident you want that public and right in your view. You don't want that segregated to a separate location. If you are getting too many production incidents, the solution isn't to hide them from view, the solution is to fix them. Everything can be changed. If there are production incidents you can't do anything about, then you can stop creating an incident on that type of event. Don't report problems that aren't problems.
+
+### Automatically changing anything
+Changes should always be driven by a process. For instance, if you set up a production process to find issues, the automatic remediation of them is a mistake. Why? Because some real problem caused the issue, automatically fixing it doesn't fix the root cause. You need to fix the root cause. Alerting to the problem is the right approach, not automatic remediation.
+
+Why do I bring this up, because this antipattern is most used for **Package Updates**. For some inane reason, people want to automatically update dependencies, and do it without reviews. And do it often, and without thinking about it. That's always wrong. There is no better waste of time for everyone than updating libraries to new versions without a concrete already identified need.
+
+**Don't automatically update your package versions.**
+**Don't automatically kill and restart machines**
+**Don't automatically invalidate caches, browser or otherwise**
+
+The list goes on. Everything should be deliberate, **here is problem X**, **here is the solution to this instance**. And then trace the problem back to source and figure out why that is happening. The last step is preventing it from being a problem in the first place.
+
+When you do this you hide critically important problems. You ignore solving the issue, and it will return. And next time it will be worse. That package update will bring down production. Your cache invalidation will spam requests to your services. Your services will run out of resources immediately after deployment.
+
+Automatic anything is wrong. Deliberate prevention on problems is the appropriate path.
+
+Some problems aren't solvable, so having the reactive validation is required, but every time that validation runs and finds a problem, do the manual investigation.
