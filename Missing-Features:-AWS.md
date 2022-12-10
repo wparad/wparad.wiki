@@ -5,6 +5,7 @@ Some great features AWS should have but it doesn't:
 
 ### DynamoDB
 * Sort keys need to be allowed in the FilterExpression
+* The Console doesn't update/read from the URL bar, so sharing links to "filters" and "queries" doesn't work.
 
 ### SQS
 * Missing 100% durability
