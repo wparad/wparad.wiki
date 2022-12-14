@@ -2,7 +2,7 @@ These are common patterns that are much better to implement than their alternati
 
 # General Development
 ### All dependencies are injected in constructors of classes
-No `new`ing up of dependencies inside functions or anywhere else.
+No `new`ing up of dependencies inside functions or anywhere else. [See composition root](#new-everything-in-the-composition-root) for non dependency `new`ing.
 
 ### No singletons except in languages that support mocking imports
 Most languages don't support `Mock`ing imports. The rare exception are languages like `javascript` that don't have "class" or "library" imports but instead actually import code. With Javascript you can mock imports, and imports can be treated as dependencies. The one exclusion to this rule is when using a singleton pattern.
