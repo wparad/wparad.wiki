@@ -82,6 +82,9 @@ The one caveat to this is each engineer get's there own account to run their cod
 
 # Pull/Merge Requests
 
+### Creating the perfect PR and creating the perfect PR review
+See [Code review Love](https://mtlynch.io/code-review-love/) and the sequel [Doing code reviews](https://mtlynch.io/tags/code-review/)
+
 ### Everything is a discussion
 Never use "comment" or posts to PRs that don't allow a discussion. It's impossible to follow and makes updating and tracking their completion a challenging activity. "what's the status of a comment", is a question no one wants to answer. Always use discussions, for everything.
 
