@@ -1,5 +1,8 @@
 Some great features GCP should have but it doesn't:
 
+## Console
+* Useless, 99% of the resources can't be created/edit/viewed/managed in the Console. If this isn't a good enough reason not to use GCP, I don't know what is.
+
 ## Buckets
 * Require Load Balancers -- What! What are these and why do they exist, why do they have IP addresses and why do I need to use them to expose a bucket as a website. It makes no sense.
 
@@ -8,3 +11,6 @@ Some great features GCP should have but it doesn't:
 
 ## Firestore
 * Is not OpenID compliant, it isn't even OAuth2 compliant.
+
+## Certificate Manager
+* Why are these 5 different versions of this service in GCP. For a monolith, there sure is a ton of duplication. Whereas a microservices company AWS has literally only one of these.
