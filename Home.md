@@ -27,6 +27,9 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Enabling SSM on EC2](https://dev.to/aws-builders/how-to-set-up-session-manager-and-enable-ssh-over-ssm-43k9)
 * [How much memory to allow to AWS Lambda](https://www.sentiatechblog.com/aws-re-invent-2020-day-3-optimizing-lambda-cost-with-multi-threading)
 
+![image](https://user-images.githubusercontent.com/5056218/212574146-900fe1f3-bbc2-4e5d-83f2-4611a2666999.png)
+
+
 ### Reading articles
 * You won't be punished for a [Good Culture](https://www.fmlainsights.com/how-does-an-employer-respond-to-an-employee-with-a-terminal-illness-and-who-doesnt-have-long-to-live/)
 * Bad engineers are promoted, but it isn't their fault [Details here](https://medium.com/@bdcroteau/delusions-in-tech-87f6571ced89)
