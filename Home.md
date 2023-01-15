@@ -25,6 +25,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
 * Log in to ECR repo: `aws ecr get-login-password | docker login --username AWS --password-stdin $ACCOUNT_ID_HERE.dkr.ecr.us-west-2.amazonaws.com`
 * [Enabling SSM on EC2](https://dev.to/aws-builders/how-to-set-up-session-manager-and-enable-ssh-over-ssm-43k9)
+* [How much memory to allow to AWS Lambda](https://www.sentiatechblog.com/aws-re-invent-2020-day-3-optimizing-lambda-cost-with-multi-threading)
 
 ### Reading articles
 * You won't be punished for a [Good Culture](https://www.fmlainsights.com/how-does-an-employer-respond-to-an-employee-with-a-terminal-illness-and-who-doesnt-have-long-to-live/)
