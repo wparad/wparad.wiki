@@ -62,6 +62,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * Even the DoD has better agile practices than your team - [DIB Guide -Detecting Agile BS](https://github.com/wparad/wparad/files/9003511/DIB_DETECTING_AGILE_BS_2018.10.05.pdf)
 * [How to give a compliment is a skill](https://theoatmeal.com/comics/brain_compliments)
 * [The Culture Map - Country Spectrum](https://user-images.githubusercontent.com/5056218/202873145-366c7355-4ec2-4e72-a10d-b6922c548be2.png)
+* [Great example of a Manager ReadMe](https://docs.google.com/document/d/1PDh5SGcs9S2nAdpQ0kV9FzKonCawIWvo7b5PObgaZPk)
 
 ### Technical related things
 * [AWS: Fairness in multi-tenant systems](https://aws.amazon.com/builders-library/fairness-in-multi-tenant-systems/)
