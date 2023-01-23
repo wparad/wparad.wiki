@@ -7,7 +7,8 @@ Some great features GCP should have but it doesn't:
 * Require Load Balancers -- What! What are these and why do they exist, why do they have IP addresses and why do I need to use them to expose a bucket as a website. It makes no sense.
 
 ## CDN
-* Doesn't support any way to dynamic update the query using Cloud Functions. Both CloudFlare and AWS CloudFront figured this out, but GCP not
+* Doesn't support any way to dynamic update the query using Cloud Functions. Both CloudFlare and AWS CloudFront figured this out, but GCP not.
+* The IAP (Identity Aware Proxy) doesn't work for every backend, because why not, which means you need the hacks specified in https://issuetracker.google.com/issues/114133245?pli=1 to secure content saved in buckets.
 
 ## Firestore
 * Is not OpenID compliant, it isn't even OAuth2 compliant.
