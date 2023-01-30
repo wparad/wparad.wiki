@@ -27,6 +27,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Enabling SSM on EC2](https://dev.to/aws-builders/how-to-set-up-session-manager-and-enable-ssh-over-ssm-43k9)
 * [How much memory to allow to AWS Lambda](https://www.sentiatechblog.com/aws-re-invent-2020-day-3-optimizing-lambda-cost-with-multi-threading)
 * There is zero reason to EKS, but if you were going to, please set it up [like this](https://www.qloudx.com/nginx-ingress-controller-for-amazon-eks-frequently-used-annotations/) - What I do instead is make the Service a type: NodePort, which doesn't tell the cloud controller to create a load balancer, configure some static ports that end up being opened on the nodes, then point a target group at those ports outside of Kubernetes.
+* [AWS Lambda cold start continuous analysis](https://maxday.github.io/lambda-perf/)
 
 ![image](https://user-images.githubusercontent.com/5056218/212574146-900fe1f3-bbc2-4e5d-83f2-4611a2666999.png)
 
