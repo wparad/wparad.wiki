@@ -17,6 +17,8 @@ Multiple classes in the same file are hard to figure out what is going wrong.
 
 The one exception to this is DTOs - Data Transfer Objects, in other words definitions of DB Schemas or API endpoint objects can go in shared places assuming they are small in size.
 
+### Inheritance is always wrong
+
 ### New everything in the `Composition root`
 Do not use a DI Framework. It might be tempting to use a magic DI Framework if you have more than 100 classes that all get newed up. At 100, it is still 100x better to new everything in the root. The composition root is the top level class of your program (it doesn't have to be `index.js` or `__init__.py`, but it is somewhere). This is the only place where new objects should be created as dependencies.
 
@@ -101,3 +103,13 @@ Context goes a long way, unless you yourself started the discussion, when you re
 
 ### Never squash or rebase unless absolutely necessary
 Squashing and rebasing during a PR makes it impossible for reviewers to see what has changed. And after a merge they corrupt the history pushed to the main line making tools that track down bugs impossible to use. While it may be "pretty" for you, it is actually negative value and pain for everyone else.
+
+# Architecture
+
+### Always use public DNS
+A great example of what goes wrong is from [AWS Morning Brief](https://www.lastweekinaws.com/podcast/aws-morning-brief/whiteboard-confessional-naming-is-hard-don-t-make-it-worse/).
+
+Further things like HTTPS won't work out of the box, and besides domain hijacking everything then needs access to the private DNS zone. Exposing your private DNS publicly IS NOT A SECURITY FLAW. There is no way to exploit it.
+
+### Exposing your IP Address is not a security flaw
+But exposing ports publicly to a service running on that IP Address is.
