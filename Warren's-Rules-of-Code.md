@@ -113,3 +113,13 @@ Further things like HTTPS won't work out of the box, and besides domain hijackin
 
 ### Exposing your IP Address is not a security flaw
 But exposing ports publicly to a service running on that IP Address is.
+
+# Databases
+
+### Data goes in Git first
+Always put data in your source code first. I don't care many users you have. If there are only ever going to be two types of something, then that enum goes in your source code. If there are only ever going to be N types of something, even if that N is one million, it still goes in your source code.
+
+You know whether something goes in source code versus a database, based on how frequently it changes. If it changes frequently it goes in a DB, if it changes once a year, it goes in the source code.
+
+### NoSQL is the default
+I don't want to hear it. NoSQL is the default database type, these are near-infinitely scaleable solutions that are optimized for most applications. You need a very very convincing use case to use a relational DB. And need a very very unique use case to need a graphDB (no graphQL is not the same thing.)
