@@ -54,6 +54,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 ### Team Management
 * [Scrum isn't effective](https://blog.pragmaticengineer.com/project-management-at-big-tech/)
 * Why [estimation is always wrong](https://erikbern.com/2019/04/15/why-software-projects-take-longer-than-you-think-a-statistical-model.html)
+* And even if you do estimate and plan, [you deliver more by delivering better](https://itamargilad.com/velocity-vs-impact/)
 * [Breaking up EM, PM, and architect responsibilities](https://larahogan.me/blog/team-leader-venn-diagram/)
 * [How to interview](./The-Interview-Process)
 
