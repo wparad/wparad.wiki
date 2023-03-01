@@ -78,6 +78,9 @@ While they are not easy to measure, you get what you measure. So measure what yo
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
 
+### Reminder to review - checklists
+* [The SaaS CTO Security Checklist](https://www.goldfiglabs.com/guide/saas-cto-security-checklist/)
+
 ### Some relevant jokes on modern humans
 * [Definition of heretic](https://www.theguardian.com/stage/2005/sep/29/comedy.religion)
 
