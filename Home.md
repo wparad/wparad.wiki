@@ -74,6 +74,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [It's important to spend X% of your time improving effectiveness](https://gigamonkeys.com/flowers/)
 * [Curated list of falsehoods that programmers believe](https://github.com/kdeldycke/awesome-falsehood)
 * [HTTP/3 + QUIC](https://www.smashingmagazine.com/2021/08/http3-core-concepts-part1/)
+* [Polymorphism is literally the worst and so are most clean code related suggestions](https://www.youtube.com/watch?v=tD5NrevFtbU)
 
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
