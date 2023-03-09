@@ -64,6 +64,18 @@ That's the full list. Any other exception in your code is absolutely not appropr
 ### Comments
 Comments should never describe what code does, they should describe why the code does it the way it does it. A comment like `fetch data from database` is worse than worthless, the only thing worse is a comment like "fetch data from database and retries 5 times on failure". That couples the implementation "5 retries" to the comment, and then if the retries change the comment must also. Don't "rewrite code in english" in a comment, that's completely unnecessary. A much better comment is the why "We retry from the database up to 5 times because the database is actually unreliable and waiting ~5 seconds is okay because this is executed async". Or "We retry multiple times because we assume eventual consistency and have a conditional update. When it fails we'll retry and attempt to merge the states. If it can't be merged, then we throw". Those are much better comments.
 
+
+### Do not make numbered keys in dicts
+Dictionaries and Objects should never have `numbered` keys. That is:
+```js
+let o = {
+  0: "zero"
+  1: "one"
+  2: "two"
+};
+```
+Inevitably someone is going to check `if (key && o[key]?.subPorperty)` before doing something, and `if(0)` is `false`.
+
 # Testing
 
 ### Test deduplication is bad
