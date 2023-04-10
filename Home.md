@@ -21,11 +21,11 @@ While they are not easy to measure, you get what you measure. So measure what yo
 
 ### AWS
 * [Connecting to RDS using SSM](https://aws.amazon.com/blogs/database/securely-connect-to-an-amazon-rds-or-amazon-ec2-database-instance-remotely-with-your-preferred-gui/) ([Alternate instructions](https://www.element7.io/2021/01/aws-ssm-session-manager-port-forwarding-to-rds-without-ssh/))
-* [SSM for EC2 needs to have access to internet](https://repost.aws/knowledge-center/ec2-systems-manager-vpc-endpoints)
 * Debugging a container in Fargate - `aws ssm start-session --target="ecs:${ClusterName}_${TaskId}_${ContainerRuntimeId}"`
 * [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
 * Log in to ECR repo: `aws ecr get-login-password | docker login --username AWS --password-stdin $ACCOUNT_ID_HERE.dkr.ecr.us-west-2.amazonaws.com`
 * [Enabling SSM on EC2](https://dev.to/aws-builders/how-to-set-up-session-manager-and-enable-ssh-over-ssm-43k9)
+  * [SSM for EC2 needs to have access to internet](https://repost.aws/knowledge-center/ec2-systems-manager-vpc-endpoints)
 * [How much memory to allow to AWS Lambda](https://www.sentiatechblog.com/aws-re-invent-2020-day-3-optimizing-lambda-cost-with-multi-threading)
 * There is zero reason to EKS, but if you were going to, please set it up [like this](https://www.qloudx.com/nginx-ingress-controller-for-amazon-eks-frequently-used-annotations/) - What I do instead is make the Service a type: NodePort, which doesn't tell the cloud controller to create a load balancer, configure some static ports that end up being opened on the nodes, then point a target group at those ports outside of Kubernetes.
 * [AWS Lambda cold start continuous analysis](https://maxday.github.io/lambda-perf/)
