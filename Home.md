@@ -21,6 +21,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 
 ### AWS
 * [Connecting to RDS using SSM](https://aws.amazon.com/blogs/database/securely-connect-to-an-amazon-rds-or-amazon-ec2-database-instance-remotely-with-your-preferred-gui/) ([Alternate instructions](https://www.element7.io/2021/01/aws-ssm-session-manager-port-forwarding-to-rds-without-ssh/))
+* [SSM for EC2 needs to have access to internet](https://repost.aws/knowledge-center/ec2-systems-manager-vpc-endpoints)
 * Debugging a container in Fargate - `aws ssm start-session --target="ecs:${ClusterName}_${TaskId}_${ContainerRuntimeId}"`
 * [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
 * Log in to ECR repo: `aws ecr get-login-password | docker login --username AWS --password-stdin $ACCOUNT_ID_HERE.dkr.ecr.us-west-2.amazonaws.com`
