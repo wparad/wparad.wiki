@@ -1,0 +1,1 @@
+* Can't convert comments into discussions (GitLab can) - So when you post a comment on a PR, it will get lost in the history.
