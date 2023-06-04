@@ -17,6 +17,7 @@ Some great features AWS should have but it doesn't:
 
 ### CloudWatch
 * Custom metrics is too expensive to use for anything
+* Anomaly detection only works on metrics, and not on logs themselves.
 
 ### Certificate Manager
 * Doesn't Support ACME HTTP01 domain verification
