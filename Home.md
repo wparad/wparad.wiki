@@ -77,6 +77,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Curated list of falsehoods that programmers believe](https://github.com/kdeldycke/awesome-falsehood)
 * [HTTP/3 + QUIC](https://www.smashingmagazine.com/2021/08/http3-core-concepts-part1/)
 * [Polymorphism is literally the worst and so are most clean code related suggestions](https://www.youtube.com/watch?v=tD5NrevFtbU)
+* [Foreign keys are bad](https://planetscale.com/docs/learn/operating-without-foreign-key-constraints)
 
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
