@@ -91,5 +91,8 @@ While they are not easy to measure, you get what you measure. So measure what yo
 ### Some relevant jokes on modern humans
 * [Definition of heretic](https://www.theguardian.com/stage/2005/sep/29/comedy.religion)
 
+### Tech Parodies
+* [Interviewee trips up interviewer](https://aphyr.com/posts/341-hexing-the-technical-interview)
+
 ### Unrelated science articles
 * [Plasma Filaments not dark matter](https://wefunder.com/updates/159724-plasma-filaments-not-dark-matter-rule-the-outer-galaxy)
