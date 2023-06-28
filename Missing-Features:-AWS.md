@@ -21,7 +21,9 @@ Some great features AWS should have but it doesn't:
 
 ### ACM Certificate Manager
 * Doesn't Support ACME HTTP01 domain verification
-* Doesn't generate RFC complaint DNS validation CNAMES name/values. (which RFC you ask, it doesn't matter...pick one, they all say `[0-9a-z-]` [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035#section-2.3.1))
+* Doesn't generate RFC complaint DNS validation CNAMES name/values. (which RFC you ask, it doesn't matter...pick one, they all say `[0-9a-z-]` [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035#section-2.3.1)) And [AWS Already knows about this failure](https://docs.aws.amazon.com/acm/latest/userguide/troubleshooting-DNS-validation.html#underscores-prohibited):
+
+> However, the CNAME name parameter must always begin with a leading underscore.
 
 ### Identity SSO
 * The "your session has expired" screen is terrible
