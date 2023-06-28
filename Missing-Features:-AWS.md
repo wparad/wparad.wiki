@@ -19,11 +19,12 @@ Some great features AWS should have but it doesn't:
 * Custom metrics is too expensive to use for anything
 * Anomaly detection only works on metrics, and not on logs themselves.
 
-### Certificate Manager
+### ACM Certificate Manager
 * Doesn't Support ACME HTTP01 domain verification
 
 ### Identity SSO
 * The "your session has expired" screen is terrible
+* Doesn't generate RFC complaint DNS validation CNAMES name/values. (which RFC you ask, it doesn't matter...pick one, they all say `[0-9a-z-]`)
 
 ### Chaos engineering
 * No ability to force a failover in Route53, trigger error responses from DynamoDB or Lambda
