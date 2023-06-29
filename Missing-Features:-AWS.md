@@ -18,6 +18,12 @@ Some great features AWS should have but it doesn't:
 ### CloudWatch
 * Custom metrics is too expensive to use for anything
 * Anomaly detection only works on metrics, and not on logs themselves.
+* Mobile is really bad experience
+* The insight data isn't cached in the UI so it's a bit of a pain to wait for a query to re-run.
+* I would like quick copy buttons or pairing down filters for data inside the insights view, i.e. collapsible hierarchies
+* I'm sure there are other UX issues here
+* I want anomaly detection on all our log messages especially the ones that contain status codes. I think there is something but we haven't tried it out yet
+* Alerting doesn't exist, I wish it did, we wrote some hacks to get our own version working using Metrics and a custom service, I wish there was a better easy cheaper answer.
 
 ### ACM Certificate Manager
 * Doesn't Support ACME HTTP01 domain verification
