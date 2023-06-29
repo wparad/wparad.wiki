@@ -20,6 +20,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 ## Great knowledge sources
 
 ### AWS
+* [Building your AWS account strategy](https://getstarted.awsworkshop.io/)
 * [Connecting to RDS using SSM](https://aws.amazon.com/blogs/database/securely-connect-to-an-amazon-rds-or-amazon-ec2-database-instance-remotely-with-your-preferred-gui/) ([Alternate instructions](https://www.element7.io/2021/01/aws-ssm-session-manager-port-forwarding-to-rds-without-ssh/))
 * Debugging a container in Fargate - `aws ssm start-session --target="ecs:${ClusterName}_${TaskId}_${ContainerRuntimeId}"`
 * [Data transfer costs](https://www.duckbillgroup.com/blog/understanding-data-transfer-in-aws/)
