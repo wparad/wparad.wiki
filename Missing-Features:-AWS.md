@@ -48,4 +48,4 @@ Never use them, Http APIs are soo much better. "But I want REST", yes, we all do
 The Rest APIs are just bad, but here's what makes them even worse: https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html#api-gateway-known-issues-rest-apis
 
 ### WAF
-* Incorrectly always returns 403 even if the status code should be something different.
+* Only supports a limited set of status code responses: https://docs.aws.amazon.com/waf/latest/developerguide/customizing-the-response-status-codes.html
