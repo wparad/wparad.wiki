@@ -50,3 +50,7 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 ### WAF
 * Only supports a limited set of [response status codes](https://docs.aws.amazon.com/waf/latest/developerguide/customizing-the-response-status-codes.html)
 * WAF Sampling captures and stores the full Authorization header to display to anyone with access to the WAF.
+
+### Support
+* Make the support screen one screen to fillout and deliver a support case, not a labyrinth
+* Fix the drop downs so that they aren't sequential. Often I know the value to dropdown 3 but not which magical values to put in 1 and 2 to get there.
