@@ -1,7 +1,7 @@
 Some great features AWS should have but it doesn't:
 
 ### APIGW
-* Support connecting to thirdparty websocket servers instead of only asking as the service side application?
+* Support connecting to thirdparty websocket servers instead of only providing the service side websocket server.
 
 ### DynamoDB
 * Sort keys need to be allowed in the FilterExpression
