@@ -47,6 +47,9 @@ Some great features AWS should have but it doesn't:
 Never use them, Http APIs are soo much better. "But I want REST", yes, we all do. So implement REST in your application, but still use the "HTTP API" version.
 The Rest APIs are just bad, but [here's what makes them even worse](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html#api-gateway-known-issues-rest-apis)
 
+### Lambda
+* ARM architecture is not available in every region
+
 ### WAF
 * Only supports a limited set of [response status codes](https://docs.aws.amazon.com/waf/latest/developerguide/customizing-the-response-status-codes.html)
 * WAF Sampling captures and stores the full Authorization header to display to anyone with access to the WAF.
