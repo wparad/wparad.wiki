@@ -24,6 +24,7 @@ Some great features AWS should have but it doesn't:
 * I'm sure there are other UX issues here
 * I want anomaly detection on all our log messages especially the ones that contain status codes. I think there is something but we haven't tried it out yet
 * Alerting doesn't exist, I wish it did, we wrote some hacks to get our own version working using Metrics and a custom service, I wish there was a better easy cheaper answer.
+* Cross Account Cloudwatch doesn't work cross region
 
 ### ACM Certificate Manager
 * Doesn't Support ACME HTTP01 domain verification
