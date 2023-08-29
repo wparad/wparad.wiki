@@ -13,5 +13,8 @@ Some great features GCP should have but it doesn't:
 ## Firestore
 * Is not OpenID compliant, it isn't even OAuth2 compliant.
 
+## CloudRun
+* By default gets an IAM role, that IAM role has tons of permissions to your GCP Project. Danger by default.
+
 ## Certificate Manager
 * Why are these 5 different versions of this service in GCP. For a monolith, there sure is a ton of duplication. Whereas a microservices company AWS has literally only one of these.
