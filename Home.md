@@ -59,6 +59,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * Why [estimation is always wrong](https://erikbern.com/2019/04/15/why-software-projects-take-longer-than-you-think-a-statistical-model.html)
 * And [Relative estimation size is irrelevant](https://www.diva-portal.org/smash/get/diva2:881296/FULLTEXT01.pdf)
 * And even if you do estimate and plan, [you deliver more by delivering better](https://itamargilad.com/velocity-vs-impact/)
+* Why estimates are off, [California San Francisco to LA trip](https://www.quora.com/Why-are-software-development-task-estimations-regularly-off-by-a-factor-of-2-3/answer/Michael-Wolfe) from Quora.
 * [Breaking up EM, PM, and architect responsibilities](https://larahogan.me/blog/team-leader-venn-diagram/)
 * [How to interview](./The-Interview-Process)
 
