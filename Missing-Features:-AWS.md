@@ -4,6 +4,7 @@ Some great features AWS should have but it doesn't:
 * Support connecting to thirdparty websocket servers instead of only providing the service side websocket server.
 
 ### DynamoDB
+* First class autoscaling support
 * Sort keys need to be allowed in the FilterExpression
 * The Console doesn't update/read from the URL bar, so sharing links to "filters" and "queries" doesn't work.
 
@@ -58,6 +59,9 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 ### Amazon Managed Service Prometheus (AMP)
 * The cloud formation resources are all `AMS::` why is this different, we may never know.
 * [out_of_order_time_window](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#tsdb) is not configurable.
+
+### AWS Autoscaling
+* What the what! Tire fire!
 
 ### Support
 * Make the support screen one screen to fillout and deliver a support case, not a labyrinth
