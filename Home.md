@@ -30,6 +30,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [How much memory to allow to AWS Lambda](https://www.sentiatechblog.com/aws-re-invent-2020-day-3-optimizing-lambda-cost-with-multi-threading)
 * There is zero reason to EKS, but if you were going to, please set it up [like this](https://www.qloudx.com/nginx-ingress-controller-for-amazon-eks-frequently-used-annotations/) - What I do instead is make the Service a type: NodePort, which doesn't tell the cloud controller to create a load balancer, configure some static ports that end up being opened on the nodes, then point a target group at those ports outside of Kubernetes.
 * [Lambda Example payloads for every service](https://docs.aws.amazon.com/lambda/latest/dg/lambda-services.html)
+* [Should I use Lambda Graviton ARM?](https://aws.amazon.com/blogs/apn/comparing-aws-lambda-arm-vs-x86-performance-cost-and-analysis-2/)
 * [AWS Lambda cold start continuous analysis](https://maxday.github.io/lambda-perf/)
 
 ![image](https://user-images.githubusercontent.com/5056218/212574146-900fe1f3-bbc2-4e5d-83f2-4611a2666999.png)
