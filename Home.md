@@ -73,6 +73,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [The Culture Map - Country Spectrum](https://user-images.githubusercontent.com/5056218/202873145-366c7355-4ec2-4e72-a10d-b6922c548be2.png)
 * [Great example of a Manager ReadMe](https://docs.google.com/document/d/1PDh5SGcs9S2nAdpQ0kV9FzKonCawIWvo7b5PObgaZPk)
 * Why takers have to be fired -[The dark side of generosity: Employees with a reputation for giving are selectively targeted for exploitation](https://www.sciencedirect.com/science/article/abs/pii/S0022103123000604)
+* [How to actively sabotage productivity](https://erikbern.com/2023/12/13/simple-sabotage-for-software.html)
 
 ### Technical related things
 * [AWS: Fairness in multi-tenant systems](https://aws.amazon.com/builders-library/fairness-in-multi-tenant-systems/)
