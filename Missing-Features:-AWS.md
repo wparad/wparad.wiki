@@ -8,6 +8,10 @@ Some great features AWS should have but it doesn't:
 * Sort keys need to be allowed in the FilterExpression
 * The Console doesn't update/read from the URL bar, so sharing links to "filters" and "queries" doesn't work.
 
+### Marketplace Seller
+* [Can't meter usage monthly without huge hacks](https://docs.aws.amazon.com/marketplace/latest/userguide/saas-integrate-subscription.html#saas-subscription-meter-usage)
+* API doesn't support idempotency
+
 ### SQS
 * Missing 100% durability
 
