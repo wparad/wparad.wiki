@@ -89,6 +89,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
+* [MDM and Domain joined machines are really bad](https://blog.redteam-pentesting.de/2024/bitwarden-heist/)
 
 ### Run an Audit - Reminder to review - checklists
 * [The SaaS CTO Security Checklist](https://www.goldfiglabs.com/guide/saas-cto-security-checklist/)
