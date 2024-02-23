@@ -104,6 +104,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 
 ### Tech Parodies
 * [Interviewee trips up interviewer](https://aphyr.com/posts/341-hexing-the-technical-interview)
+* [Simplicity in Security is better](https://max.levch.in/post/724289457144070144/shamir-secret-sharing-its-3am-paul-the-head-of)
 
 ### Unrelated science articles
 * [Plasma Filaments not dark matter](https://wefunder.com/updates/159724-plasma-filaments-not-dark-matter-rule-the-outer-galaxy)
