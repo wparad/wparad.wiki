@@ -51,6 +51,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Don't say hey in Slack async chat](https://www.nohello.com/) - No Hello.com
 * [Employee's deciding their own salaries](https://hbr.org/2011/12/first-lets-fire-all-the-managers) [Morningstar](https://www.morningstarco.com/) tomatoes and Buurtzorg
 * [Why receiving positive feedback is challenging](https://theoatmeal.com/comics/brain_compliments) - (Hint: It's not your fault)
+* [How to lose a lot of money in 45 minutes](https://specbranch.com/posts/knight-capital/) - The automated stock trading disaster.
 
 ### Engineer Organization technical evaluation
 * [Advice on how to do a technical eval](https://blog.langworth.com/tech-eval)
