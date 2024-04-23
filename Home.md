@@ -87,6 +87,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Foreign keys are bad](https://planetscale.com/docs/learn/operating-without-foreign-key-constraints)
 * [Why software programming class inheritance is wrong](https://www.youtube.com/watch?v=wfMtDGfHWpA&t=5s)
 * [Building complex queries in REST is hard](https://www.moesif.com/blog/technical/api-design/REST-API-Design-Filtering-Sorting-and-Pagination/)
+* [How to communicate at the right level for your audience](https://github.com/wparad/wparad/assets/5056218/68712411-3697-4272-9f21-6dd2e10dc778)
 
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
