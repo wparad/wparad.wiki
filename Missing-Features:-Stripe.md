@@ -16,6 +16,7 @@
 * No way to change pricing for `Prices`
 * No way to change metered configuration for Plans
 * No way to have description on the subscription invoice for your customers to know what account they are using.
+  * This means that if a customer has multiple subscriptions there is no way to put that information on the invoice, they will never know which invoice is for which subscription.
 
 ## Payment Methods
 * Declined cards are not marked that way, you need to keep track of that yourself if you want to show that to your users.
