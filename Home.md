@@ -94,6 +94,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [MDM and Domain joined machines are really bad](https://blog.redteam-pentesting.de/2024/bitwarden-heist/)
 * [Security Domains](https://github.com/wparad/wparad/assets/5056218/ef4e3311-a1a2-4b4f-a77c-5dbf622be45f) - [There is more than red and blue teams](https://hackernoon.com/introducing-the-infosec-colour-wheel-blending-developers-with-red-and-blue-security-teams-6437c1a07700).
 * [Security areas](https://github.com/wparad/wparad/assets/5056218/8426d852-edeb-4c53-8a5c-b4a34b255ca6)
+* [Billing and access control don't mix](https://arnon.dk/why-you-should-separate-your-billing-from-entitlement/)
 
 
 ### Run an Audit - Reminder to review - checklists
