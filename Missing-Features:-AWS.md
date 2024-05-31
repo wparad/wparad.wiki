@@ -53,6 +53,11 @@ Some great features AWS should have but it doesn't:
 Never use them, Http APIs are soo much better. "But I want REST", yes, we all do. So implement REST in your application, but still use the "HTTP API" version.
 The Rest APIs are just bad, but [here's what makes them even worse](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html#api-gateway-known-issues-rest-apis)
 
+### S3
+* S3 has too much legacy making most of it really confusing, a modern S3 would include just two things--private blob storage, and a streamlined approach to pre-signed uploads/downloads, especially regarding multiparts.
+* [S3 Legacy confusion](https://blog.plerion.com/things-you-wish-you-didnt-need-to-know-about-s3/
+)
+
 ### Lambda
 * ARM architecture is not available in every region
 
