@@ -100,6 +100,8 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Security areas](https://github.com/wparad/wparad/assets/5056218/8426d852-edeb-4c53-8a5c-b4a34b255ca6)
 * [Billing and access control don't mix](https://arnon.dk/why-you-should-separate-your-billing-from-entitlement/)
 
+### Product Management
+* [How to build a strategy](https://productify.substack.com/p/this-is-only-strategy-framework-you)
 
 ### Run an Audit - Reminder to review - checklists
 * [The SaaS CTO Security Checklist](https://www.goldfiglabs.com/guide/saas-cto-security-checklist/)
