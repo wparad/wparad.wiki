@@ -77,6 +77,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * Why takers have to be fired -[The dark side of generosity: Employees with a reputation for giving are selectively targeted for exploitation](https://www.sciencedirect.com/science/article/abs/pii/S0022103123000604)
 * [How to actively sabotage productivity](https://erikbern.com/2023/12/13/simple-sabotage-for-software.html)
 * [What Google Learned From Its Quest to Build the Perfect Team](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html). [PDF](https://github.com/user-attachments/files/15742824/What.Google.Learned.From.Its.Quest.to.Build.the.Perfect.Team.-.The.New.York.Times.pdf)
+* [What makes Ted Lasso a great leader](https://www.youtube.com/watch?v=i429ScYzwdI)
 
 
 ### Technical related things
