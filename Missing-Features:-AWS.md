@@ -60,6 +60,7 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 
 ### Lambda
 * ARM architecture is not available in every region
+* Only SQS and SF automatically retry delivery on Lambda execution failures, READ: bugs in your code. That means *Never trigger lambda directly from anywhere else*.
 
 ### WAF
 * Only supports a limited set of [response status codes](https://docs.aws.amazon.com/waf/latest/developerguide/customizing-the-response-status-codes.html)
