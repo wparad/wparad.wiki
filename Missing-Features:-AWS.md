@@ -15,6 +15,9 @@ Some great features AWS should have but it doesn't:
 ### SQS
 * Missing 100% durability
 
+### CloudFront
+* Signed Cookies and Urls don't support preventing users from deleting your content (Custom policies can't help you)
+
 ### CloudFormation
 * All Inputs should be valid `Return Values` for every resource, but they aren't which means in most cases it is impossible to not duplicate the input multiple times.
 * Circular dependency issues need to be eliminated, there are a few resources that are just obvious problems (usually S3 Bucket + policy of some sort), do an ex post facto resolution of circular dependencies and just don't have a problem. There is nothing wrong with the two resource cycle.
