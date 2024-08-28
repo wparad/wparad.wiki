@@ -69,6 +69,7 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 * Only supports a limited set of [response status codes](https://docs.aws.amazon.com/waf/latest/developerguide/customizing-the-response-status-codes.html)
 * WAF Sampling captures and stores the full Authorization header to display to anyone with access to the WAF.
 * Can't do SHA1 or SHA256 hashing validation.
+* Cannot rate limit based on JA3 hashes
 
 ### Amazon Managed Service Prometheus (AMP)
 * The cloud formation resources are all `AMS::` why is this different, we may never know.
