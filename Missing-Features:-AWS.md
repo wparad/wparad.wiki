@@ -16,7 +16,7 @@ Some great features AWS should have but it doesn't:
 * Missing 100% durability
 
 ### CloudFront
-* Signed Cookies and Urls don't support preventing users from deleting your content (Custom policies can't help you)
+* Signed Cookies and Urls don't support preventing users from deleting your content (Custom policies can't help you) - There is no way to set in a signed cookie "can only be used with method GET", which means PUTs/POSTs/DELETEs will be forwarded still to the origin.
 
 ### CloudFormation
 * All Inputs should be valid `Return Values` for every resource, but they aren't which means in most cases it is impossible to not duplicate the input multiple times.
