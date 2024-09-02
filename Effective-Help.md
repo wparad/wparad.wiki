@@ -16,6 +16,11 @@ I want to help you. To do that most effectively, explicitly share the problem yo
 * There info on the internet which is wrong even in AWS docs, and especially in their guest blogs. These were written in the past, as a way to "do a thing", but that doesn't mean you should. Avoid asking "how do I do what this other person did in this 30 minute video", ask instead--How do I get X to happen.
 * Focus on your core problem - A lot of the time, your actual error might not be relevant or interesting, it probably isn't where the real issue is. You might be getting rate-limited by some API you are calling. Don't ask us about "how do wait inside some custom code", you could ask "How do I avoid getting rate-limited", but even better would be "what's the best way to consume this API" or "what's the best way to _get all the current countries in the world_."
 
+## Remember
+<img width="600px" src="https://github.com/user-attachments/assets/6588b429-14ab-483c-a1ab-cb3cc609e277">
+
+
+
 ## The long version
 To be able to help as many people as I can, getting to the point as fast as possible is important, but it also can be jarring. So rather than explain a huge back story up front, I've shared above exactly what you can do to help me (and others in the community) help you.
 
