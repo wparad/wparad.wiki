@@ -28,7 +28,7 @@ You work with the candidate to figure out if they are a fit, it isn’t you agai
 # Culture Fit
 
 # Coding Interview
-[Great insight into coding interviews](https://freakingrectangle.com/2022/04/15/how-to-freaking-hire-great-developers/)
+[Great insight into coding interviews](https://web.archive.org/web/20220425145453/http://freakingrectangle.com/2022/04/15/how-to-freaking-hire-great-developers/?hss_channel=tw-3007999155)
 
 # System Design Interview
 
