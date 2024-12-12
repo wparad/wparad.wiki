@@ -81,6 +81,9 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 ### AWS Autoscaling
 * What the what! Tire fire!
 
+### SES
+Doesn't support custom domain key naming for DKIM
+
 ### Support
 * Make the support screen one screen to fillout and deliver a support case, not a labyrinth
 * Fix the drop downs so that they aren't sequential. Often I know the value to dropdown 3 but not which magical values to put in 1 and 2 to get there.
