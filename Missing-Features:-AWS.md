@@ -7,6 +7,7 @@ Some great features AWS should have but it doesn't:
 * First class autoscaling support
 * Sort keys need to be allowed in the FilterExpression
 * The Console doesn't update/read from the URL bar, so sharing links to "filters" and "queries" doesn't work.
+* Does not support dynomodb table groups
 
 ### Marketplace Seller
 * [Can't meter usage monthly without huge hacks](https://docs.aws.amazon.com/marketplace/latest/userguide/saas-integrate-subscription.html#saas-subscription-meter-usage)
@@ -17,6 +18,7 @@ Some great features AWS should have but it doesn't:
 
 ### CloudFront
 * Signed Cookies and Urls don't support preventing users from deleting your content (Custom policies can't help you) - There is no way to set in a signed cookie "can only be used with method GET", which means PUTs/POSTs/DELETEs will be forwarded still to the origin.
+* Only one certificate allowed per distribution
 
 ### CloudFormation
 * All Inputs should be valid `Return Values` for every resource, but they aren't which means in most cases it is impossible to not duplicate the input multiple times.
