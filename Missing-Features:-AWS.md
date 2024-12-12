@@ -12,6 +12,7 @@ Some great features AWS should have but it doesn't:
 ### Marketplace Seller
 * [Can't meter usage monthly without huge hacks](https://docs.aws.amazon.com/marketplace/latest/userguide/saas-integrate-subscription.html#saas-subscription-meter-usage)
 * API doesn't support idempotency
+* Can't meter partial cents for usage, $0.01 is the smallest rate
 
 ### SQS
 * Missing 100% durability
