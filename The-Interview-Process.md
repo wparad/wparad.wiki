@@ -32,6 +32,8 @@ You work with the candidate to figure out if they are a fit, it isn’t you agai
 
 # System Design Interview
 
+We want to design the software system that runs a robot restaurant. The goal is that no human staff will work in the restaurant, all the staff are robots. Walk me through your high level architecture that would include the necessary components to handle all aspects of the customers visit, make sure to handle from the moment the customer arrives until they pay. Then we will walk through a few different scenarios and see how your system performs. I don't expect working code, but I do expect class names, pseudo properties. Also remember this will run in the cloud, so feel free to call out any important considerations for the different components. And later when we review the scenarios I would expect some flow diagrams. It's important that you write down on the board what you are thinking and explaining to me. If there is anything I don't understand, I will ask questions.
+
 # Behavioral Interview
 
 Before you start this interview make sure to get feedback from the other 4 interviewers (+ hiring manager) any concrete questions or probing that needs to be done. You don’t need to know how they did, but you need to focus on answering open questions as well. **This is a conversation**. The questions below are to be answered indirectly by the candidate. Great candidates will up answering multiple questions in one story. **Stay on the story**. The less you jump around the easier it is to have a great conversation. Focus on the conversation, and engaging the candidate.
