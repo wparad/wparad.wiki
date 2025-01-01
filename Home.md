@@ -78,7 +78,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [How to actively sabotage productivity](https://erikbern.com/2023/12/13/simple-sabotage-for-software.html)
 * [What Google Learned From Its Quest to Build the Perfect Team](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html). [PDF](https://github.com/user-attachments/files/15742824/What.Google.Learned.From.Its.Quest.to.Build.the.Perfect.Team.-.The.New.York.Times.pdf)
 * [What makes Ted Lasso a great leader](https://www.youtube.com/watch?v=i429ScYzwdI)
-
+* [Be selective about glue work](https://www.seangoedecke.com/glue-work-considered-harmful) - See Metcalfe’s law, Reed’s law and Amdahl’s law for the technical reasons why glue work is actually problematic.
 
 ### Technical related things
 * [AWS: Fairness in multi-tenant systems](https://aws.amazon.com/builders-library/fairness-in-multi-tenant-systems/)
