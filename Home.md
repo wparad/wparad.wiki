@@ -104,6 +104,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 
 ### Product Management
 * [How to build a strategy](https://productify.substack.com/p/this-is-only-strategy-framework-you)
+* [How to not roll out a pricing change by Patreon](https://www.fishmanafnewsletter.com/p/how-to-land-a-pricing-change)
 
 ### Run an Audit - Reminder to review - checklists
 * [The SaaS CTO Security Checklist](https://www.goldfiglabs.com/guide/saas-cto-security-checklist/)
