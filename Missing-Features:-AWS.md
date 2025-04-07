@@ -1,21 +1,29 @@
 Some great features AWS should have but it doesn't:
 
-### APIGW
+### AWS Autoscaling
+* What the what! Tire fire!
+
+### APIGW WebSockt API
 * Support connecting to thirdparty websocket servers instead of only providing the service side websocket server.
 
-### DynamoDB
-* First class autoscaling support
-* Sort keys need to be allowed in the FilterExpression
-* The Console doesn't update/read from the URL bar, so sharing links to "filters" and "queries" doesn't work.
-* Does not support dynomodb table groups
+### APIGW Rest APIs
+Never use them, Http APIs are soo much better. "But I want REST", yes, we all do. So implement REST in your application, but still use the "HTTP API" version.
+The Rest APIs are just bad, but [here's what makes them even worse](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html#api-gateway-known-issues-rest-apis)
 
-### Marketplace Seller
-* [Can't meter usage monthly without huge hacks](https://docs.aws.amazon.com/marketplace/latest/userguide/saas-integrate-subscription.html#saas-subscription-meter-usage)
-* API doesn't support idempotency
-* Can't meter partial cents for usage, $0.01 is the smallest rate
+### APIGW HTTPs API
+* Not supported in every region.
 
-### SQS
-* Missing 100% durability
+### Billing
+* Invoicing does not support CHF, you can only choose CHF if you set up credit card changing.
+
+### Certificate Manager
+* Doesn't Support ACME HTTP01 domain verification
+* Doesn't generate RFC complaint DNS validation CNAMES name/values. (which RFC you ask, it doesn't matter...pick one, they all say `[0-9a-z-]` [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035#section-2.3.1)) And [AWS Already knows about this failure](https://docs.aws.amazon.com/acm/latest/userguide/troubleshooting-DNS-validation.html#underscores-prohibited):
+
+> However, the CNAME name parameter must always begin with a leading underscore.
+
+### Chaos engineering
+* No ability to force a failover in Route53, trigger error responses from DynamoDB or Lambda
 
 ### CloudFront
 * Signed Cookies and Urls don't support preventing users from deleting your content (Custom policies can't help you) - There is no way to set in a signed cookie "can only be used with method GET", which means PUTs/POSTs/DELETEs will be forwarded still to the origin.
@@ -37,53 +45,42 @@ Some great features AWS should have but it doesn't:
 * Alerting doesn't exist, I wish it did, we wrote some hacks to get our own version working using Metrics and a custom service, I wish there was a better easy cheaper answer.
 * Cross Account Cloudwatch doesn't work cross region
 
-### ACM Certificate Manager
-* Doesn't Support ACME HTTP01 domain verification
-* Doesn't generate RFC complaint DNS validation CNAMES name/values. (which RFC you ask, it doesn't matter...pick one, they all say `[0-9a-z-]` [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035#section-2.3.1)) And [AWS Already knows about this failure](https://docs.aws.amazon.com/acm/latest/userguide/troubleshooting-DNS-validation.html#underscores-prohibited):
+### DynamoDB
+* First class autoscaling support
+* Sort keys need to be allowed in the FilterExpression
+* The Console doesn't update/read from the URL bar, so sharing links to "filters" and "queries" doesn't work.
+* Does not support dynomodb table groups
 
-> However, the CNAME name parameter must always begin with a leading underscore.
+### EventBridge
+* Does not support durable Event Trigger Lambda Execution Retries
 
 ### Identity SSO
 * The "your session has expired" screen is terrible
 
-### Chaos engineering
-* No ability to force a failover in Route53, trigger error responses from DynamoDB or Lambda
+### Lambda
+* ARM architecture is not available in every region
+* Only SQS and SF automatically retry delivery on Lambda execution failures, READ: bugs in your code. That means *Never trigger lambda directly from anywhere else*.
 
-### Billing
-* Invoicing does not support CHF, you can only choose CHF if you set up credit card changing.
-
-### Marketplace
+### Marketplace Seller
 * Does not support bank accounts outside of the US (Section 5.2 of the contract)
+* [Can't meter usage monthly without huge hacks](https://docs.aws.amazon.com/marketplace/latest/userguide/saas-integrate-subscription.html#saas-subscription-meter-usage)
+* API doesn't support idempotency
+* Can't meter partial cents for usage, $0.01 is the smallest rate
 
-### APIGW Rest APIs
-Never use them, Http APIs are soo much better. "But I want REST", yes, we all do. So implement REST in your application, but still use the "HTTP API" version.
-The Rest APIs are just bad, but [here's what makes them even worse](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html#api-gateway-known-issues-rest-apis)
+### Prometheus: Amazon Managed Service Prometheus (AMP)
+* The cloud formation resources are all `AMS::` why is this different, we may never know.
+* [out_of_order_time_window](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#tsdb) is not configurable.
 
-### APIGW HTTPs API
-* Not supported in every region.
+### SQS
+* Missing 100% durability
 
 ### S3
 * S3 has too much legacy making most of it really confusing, a modern S3 would include just two things--private blob storage, and a streamlined approach to pre-signed uploads/downloads, especially regarding multiparts.
 * [S3 Legacy confusion](https://blog.plerion.com/things-you-wish-you-didnt-need-to-know-about-s3/
 )
 * Pre-Signed POST for multi-part uploads has the worst DevEx ever, which involves managing all the parts individually.
+* Does not support durable Event Trigger Lambda Execution Retries
 
-### Lambda
-* ARM architecture is not available in every region
-* Only SQS and SF automatically retry delivery on Lambda execution failures, READ: bugs in your code. That means *Never trigger lambda directly from anywhere else*.
-
-### WAF
-* Only supports a limited set of [response status codes](https://docs.aws.amazon.com/waf/latest/developerguide/customizing-the-response-status-codes.html)
-* WAF Sampling captures and stores the full Authorization header to display to anyone with access to the WAF.
-* Can't do SHA1 or SHA256 hashing validation.
-* Cannot rate limit based on JA3 hashes
-
-### Amazon Managed Service Prometheus (AMP)
-* The cloud formation resources are all `AMS::` why is this different, we may never know.
-* [out_of_order_time_window](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#tsdb) is not configurable.
-
-### AWS Autoscaling
-* What the what! Tire fire!
 
 ### SES
 Doesn't support custom domain key naming for DKIM
@@ -91,3 +88,9 @@ Doesn't support custom domain key naming for DKIM
 ### Support
 * Make the support screen one screen to fillout and deliver a support case, not a labyrinth
 * Fix the drop downs so that they aren't sequential. Often I know the value to dropdown 3 but not which magical values to put in 1 and 2 to get there.
+
+### WAF
+* Only supports a limited set of [response status codes](https://docs.aws.amazon.com/waf/latest/developerguide/customizing-the-response-status-codes.html)
+* WAF Sampling captures and stores the full Authorization header to display to anyone with access to the WAF.
+* Can't do SHA1 or SHA256 hashing validation.
+* ~Cannot rate limit based on JA3 hashes~
