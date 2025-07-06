@@ -94,6 +94,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [How to communicate at the right level for your audience](https://github.com/wparad/wparad/assets/5056218/68712411-3697-4272-9f21-6dd2e10dc778)
 * [Maybe don't use graphQL](https://bessey.dev/blog/2024/05/24/why-im-over-graphql/)
 * [Evaluating and improving code readability](https://seeinglogic.com/posts/visual-readability-patterns/)
+* [Postal's Law: or why "be liberal in what you accept" is wrong](https://www.ietf.org/archive/id/draft-iab-protocol-maintenance-05.html)
 
 ### Security advice
 * [Intermediate: assumptions not to make](https://gotchas.salusa.dev/)
