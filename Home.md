@@ -91,7 +91,6 @@ While they are not easy to measure, you get what you measure. So measure what yo
 * [Foreign keys are bad](https://planetscale.com/docs/learn/operating-without-foreign-key-constraints)
 * [Why software programming class inheritance is wrong](https://www.youtube.com/watch?v=wfMtDGfHWpA&t=5s)
 * [Building complex queries in REST is hard](https://www.moesif.com/blog/technical/api-design/REST-API-Design-Filtering-Sorting-and-Pagination/)
-* [How to communicate at the right level for your audience](https://github.com/wparad/wparad/assets/5056218/68712411-3697-4272-9f21-6dd2e10dc778)
 * [Maybe don't use graphQL](https://bessey.dev/blog/2024/05/24/why-im-over-graphql/)
 * [Evaluating and improving code readability](https://seeinglogic.com/posts/visual-readability-patterns/)
 * [Postal's Law: or why "be liberal in what you accept" is wrong](https://www.ietf.org/archive/id/draft-iab-protocol-maintenance-05.html)
@@ -107,6 +106,10 @@ While they are not easy to measure, you get what you measure. So measure what yo
 ### Product Management
 * [How to build a strategy](https://productify.substack.com/p/this-is-only-strategy-framework-you)
 * [How to not roll out a pricing change by Patreon](https://www.fishmanafnewsletter.com/p/how-to-land-a-pricing-change)
+
+### Startup related advice
+* [How to communicate at the right level for your audience](https://github.com/wparad/wparad/assets/5056218/68712411-3697-4272-9f21-6dd2e10dc778)
+* [Expected next action for your startup](https://github.com/user-attachments/assets/1a5cbcc6-07c8-4ae5-ade8-f274026eaff6)
 
 ### Run an Audit - Reminder to review - checklists
 * [The SaaS CTO Security Checklist](https://www.goldfiglabs.com/guide/saas-cto-security-checklist/)
