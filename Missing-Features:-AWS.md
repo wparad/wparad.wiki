@@ -33,6 +33,11 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 * All Inputs should be valid `Return Values` for every resource, but they aren't which means in most cases it is impossible to not duplicate the input multiple times.
 * Circular dependency issues need to be eliminated, there are a few resources that are just obvious problems (usually S3 Bucket + policy of some sort), do an ex post facto resolution of circular dependencies and just don't have a problem. There is nothing wrong with the two resource cycle.
 * Link to OU stack set from CF stack
+* Resources that have hidden dependencies especially with api gateway v2.
+* Missing properties in cloudformation that exist on actual resources
+* cloudformation is really really slow for deployment of some things
+* everything related to stack sets and nested stacks is god awful that we will never use nested stacks or stack sets ever again. It's much easier to just deploy to each region individually than it is to have cloudformation manage it
+* Anything related to WAF/CloudFront has to be deployed in us-east-1
 
 ### CloudWatch
 * Custom metrics is too expensive to use for anything
