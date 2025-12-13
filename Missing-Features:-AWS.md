@@ -28,6 +28,7 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 ### CloudFront
 * Signed Cookies and Urls don't support preventing users from deleting your content (Custom policies can't help you) - There is no way to set in a signed cookie "can only be used with method GET", which means PUTs/POSTs/DELETEs will be forwarded still to the origin.
 * Only one certificate allowed per distribution
+* Missing API Action: `GetDistributionsByAlias`
 
 ### CloudFormation
 * All Inputs should be valid `Return Values` for every resource, but they aren't which means in most cases it is impossible to not duplicate the input multiple times.
