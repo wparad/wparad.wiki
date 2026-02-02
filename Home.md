@@ -129,3 +129,4 @@ While they are not easy to measure, you get what you measure. So measure what yo
 
 ### Unrelated science articles
 * [Plasma Filaments not dark matter](https://wefunder.com/updates/159724-plasma-filaments-not-dark-matter-rule-the-outer-galaxy)
+* [Million Monkey Typewriters](https://www.bbc.com/news/technology-15060310)
