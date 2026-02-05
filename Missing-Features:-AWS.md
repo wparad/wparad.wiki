@@ -37,8 +37,10 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 * Resources that have hidden dependencies especially with api gateway v2.
 * Missing properties in cloudformation that exist on actual resources
 * cloudformation is really really slow for deployment of some things
-* everything related to stack sets and nested stacks is god awful that we will never use nested stacks or stack sets ever again. It's much easier to just deploy to each region individually than it is to have cloudformation manage it
+* everything related to stack sets and nested stacks is god awful that we will never use nested stacks or stack sets ever again. It's much easier to just deploy to each region individually than it is to have cloudformation manage it. Everything multi-region for us is managed by dynamically creating CFN templates.
 * Anything related to WAF/CloudFront has to be deployed in us-east-1
+* No great ability to provide idempotent conditional stack creation link for other people. And support redirecting back to a known location as part of app flow.
+
 
 ### CloudWatch
 * Custom metrics is too expensive to use for anything
