@@ -40,7 +40,7 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 * everything related to stack sets and nested stacks is god awful that we will never use nested stacks or stack sets ever again. It's much easier to just deploy to each region individually than it is to have cloudformation manage it. Everything multi-region for us is managed by dynamically creating CFN templates.
 * Anything related to WAF/CloudFront has to be deployed in us-east-1
 * No great ability to provide idempotent conditional stack creation link for other people. And support redirecting back to a known location as part of app flow.
-* **But The biggest problem** is that you can't have multistack deployments.
+* **But The biggest problem** is that you can't have **multi-region deployments**.
 
 
 ### CloudWatch
