@@ -41,6 +41,11 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 * Anything related to WAF/CloudFront has to be deployed in us-east-1
 * No great ability to provide idempotent conditional stack creation link for other people. And support redirecting back to a known location as part of app flow.
 * **But The biggest problem** is that you can't have **multi-region deployments**.
+* Should prevent deletion of stateful resources that are **In Use**.
+* Incredibly annoying to deploy CI/CD access to AWS accounts
+* Impossible to deploy IIC Permission Sets, because they have to be deployed to the management account.
+* Impossible to not give the CI/CD pipeline Administrator-Access because eventually every permission is necessary. There's not really a grey area. CICD should be able to create resources in specific AWS Services, and delete resources only that they just created or aren't being used anymore.
+
 
 
 ### CloudWatch
