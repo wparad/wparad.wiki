@@ -45,8 +45,7 @@ The Rest APIs are just bad, but [here's what makes them even worse](https://docs
 * Incredibly annoying to deploy CI/CD access to AWS accounts
 * Impossible to deploy IIC Permission Sets, because they have to be deployed to the management account.
 * Impossible to not give the CI/CD pipeline Administrator-Access because eventually every permission is necessary. There's not really a grey area. CICD should be able to create resources in specific AWS Services, and delete resources only that they just created or aren't being used anymore.
-
-
+* IMPORT for resources is broken UX, it's a huge pain to pass the existing template as a parameter to the CLI call. I don't know how any one is using IMPORT, but in practice it seems impossible to use easily.
 
 ### CloudWatch
 * Custom metrics is too expensive to use for anything
