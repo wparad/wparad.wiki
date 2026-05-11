@@ -107,3 +107,14 @@ Doesn't support custom domain key naming for DKIM
 * WAF Sampling captures and stores the full Authorization header to display to anyone with access to the WAF.
 * Can't do SHA1 or SHA256 hashing validation.
 * ~Cannot rate limit based on JA3 hashes~
+
+### Kiro
+
+Been using Kiro quite extensively, and some critical failure modes:
+* Can't copy from the IDE chat window. Critical failure
+* Kiro attempts to manipulate you to do what "it" "wants".
+* spec/design files can only be specified at the top level, which means multiple repo workspaces don't work. yikes
+* Kiro doesn't even know what has gone on in the same context window, so you can't refer to what has happening
+* There is no way to get it to udpate how it is thinking about something that it is currently executing. Is it executing a bash script. it won't tell you why, and you can't tell it to why that is wrong or ask about it. It just will say "I don't know what you are talking about.
+* It frequently crashes when trying to switch models
+* The concept of "multiple sessions" is a lie, there is really only one session, I don't know why there are multiple tabs.
