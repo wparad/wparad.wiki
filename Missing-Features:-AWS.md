@@ -119,7 +119,7 @@ Been using Kiro quite extensively, and some critical failure modes:
 * It frequently crashes when trying to switch models
 * The concept of "multiple sessions" is a lie, there is really only one session, I don't know why there are multiple tabs.
 
-#### Lambda MicroVMs
+### Lambda MicroVMs
 * Requires a "AWS Service Proxy" likely for access, but that has to be run in some sort of EC2 machine which would defeat the purpose
 * Can't define the CloudWatch group for them
 * Have to manage the list of lambda microVMs ourselves
