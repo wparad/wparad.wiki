@@ -118,3 +118,9 @@ Been using Kiro quite extensively, and some critical failure modes:
 * There is no way to get it to udpate how it is thinking about something that it is currently executing. Is it executing a bash script. it won't tell you why, and you can't tell it to why that is wrong or ask about it. It just will say "I don't know what you are talking about.
 * It frequently crashes when trying to switch models
 * The concept of "multiple sessions" is a lie, there is really only one session, I don't know why there are multiple tabs.
+
+#### Lambda MicroVMs
+* Requires a "AWS Service Proxy" likely for access, but that has to be run in some sort of EC2 machine which would defeat the purpose
+* Can't define the CloudWatch group for them
+* Have to manage the list of lambda microVMs ourselves
+* Ipv6 support ingress and egress
