@@ -121,6 +121,5 @@ Been using Kiro quite extensively, and some critical failure modes:
 
 ### Lambda MicroVMs
 * Requires a "AWS Service Proxy" likely for access, but that has to be run in some sort of EC2 machine which would defeat the purpose
-* Can't define the CloudWatch group for them
 * Have to manage the list of lambda microVMs ourselves
 * Ipv6 support ingress and egress
