@@ -126,6 +126,7 @@ While they are not easy to measure, you get what you measure. So measure what yo
 
 ### Some things about ASD
 * [Effect of advertising on item selection](https://journals.sagepub.com/doi/full/10.1177/0956797617694867)
+* [ASDs](https://neuroclastic.com/its-a-spectrum-doesnt-mean-what-you-think/)
 
 ### Unrelated science articles
 * [Plasma Filaments not dark matter](https://wefunder.com/updates/159724-plasma-filaments-not-dark-matter-rule-the-outer-galaxy)
