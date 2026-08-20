@@ -3,3 +3,4 @@
 * [Crow asking for water](http://i.imgur.com/KlDDjhf.gif)
 * [I Just bought this one.](https://www.youtube.com/watch?v=EdRMVhlNP5I&index=4&list=FLGAHaGyPeVvsfuX14LSTqmg)
 * [What's the most common PIN?](http://datagenetics.com/blog/september32012/index.html)
+* [How to count in European languages](https://brilliantmaps.com/number-92/)
